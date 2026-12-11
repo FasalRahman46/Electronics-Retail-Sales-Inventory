@@ -1,0 +1,73 @@
+store,product_id,product,category,stock_on_hand,reorder_level,low_stock,stockout,stock_value
+Abu Dhabi,P001,Laptop 1,Laptop,2,15,1,0,4450
+Abu Dhabi,P017,Keyboard 1,Keyboard,2,15,1,0,180
+Abu Dhabi,P024,Tablet 4,Tablet,2,24,1,0,1600
+Dubai,P004,Laptop 4,Laptop,3,24,1,0,6900
+Abu Dhabi,P020,Keyboard 4,Keyboard,3,24,1,0,495
+Sharjah,P022,Tablet 2,Tablet,3,18,1,0,2250
+Abu Dhabi,P021,Tablet 1,Tablet,4,15,1,0,2900
+Dubai,P011,Monitor 3,Monitor,5,21,1,0,3025
+Sharjah,P016,Headphones 4,Headphones,5,24,1,0,1050
+Dubai,P003,Laptop 3,Laptop,8,21,1,0,18200
+Abu Dhabi,P005,Smartphone 1,Smartphone,11,15,1,0,14025
+Dubai,P013,Headphones 1,Headphones,12,15,1,0,1620
+Sharjah,P013,Headphones 1,Headphones,12,15,1,0,1620
+Abu Dhabi,P008,Smartphone 4,Smartphone,16,24,1,0,21600
+Dubai,P008,Smartphone 4,Smartphone,17,24,1,0,22950
+Abu Dhabi,P007,Smartphone 3,Smartphone,18,21,1,0,23850
+Sharjah,P012,Monitor 4,Monitor,18,24,1,0,11340
+Abu Dhabi,P016,Headphones 4,Headphones,20,24,1,0,4200
+Sharjah,P015,Headphones 3,Headphones,21,21,1,0,3885
+Sharjah,P023,Tablet 3,Tablet,21,21,1,0,16275
+Sharjah,P024,Tablet 4,Tablet,22,24,1,0,17600
+Dubai,P006,Smartphone 2,Smartphone,19,18,0,0,24700
+Sharjah,P005,Smartphone 1,Smartphone,19,15,0,0,24225
+Dubai,P002,Laptop 2,Laptop,20,18,0,0,45000
+Abu Dhabi,P023,Tablet 3,Tablet,22,21,0,0,17050
+Dubai,P010,Monitor 2,Monitor,26,18,0,0,15080
+Sharjah,P020,Keyboard 4,Keyboard,26,24,0,0,4290
+Dubai,P016,Headphones 4,Headphones,30,24,0,0,6300
+Abu Dhabi,P004,Laptop 4,Laptop,30,24,0,0,69000
+Sharjah,P010,Monitor 2,Monitor,30,18,0,0,17400
+Dubai,P001,Laptop 1,Laptop,31,15,0,0,68975
+Abu Dhabi,P010,Monitor 2,Monitor,31,18,0,0,17980
+Abu Dhabi,P002,Laptop 2,Laptop,32,18,0,0,72000
+Dubai,P021,Tablet 1,Tablet,33,15,0,0,23925
+Dubai,P018,Keyboard 2,Keyboard,34,18,0,0,3910
+Abu Dhabi,P018,Keyboard 2,Keyboard,36,18,0,0,4140
+Abu Dhabi,P019,Keyboard 3,Keyboard,38,21,0,0,5320
+Dubai,P014,Headphones 2,Headphones,40,18,0,0,6400
+Sharjah,P004,Laptop 4,Laptop,44,24,0,0,101200
+Dubai,P023,Tablet 3,Tablet,45,21,0,0,34875
+Sharjah,P007,Smartphone 3,Smartphone,45,21,0,0,59625
+Sharjah,P017,Keyboard 1,Keyboard,45,15,0,0,4050
+Sharjah,P009,Monitor 1,Monitor,46,15,0,0,25530
+Sharjah,P011,Monitor 3,Monitor,46,21,0,0,27830
+Abu Dhabi,P014,Headphones 2,Headphones,52,18,0,0,8320
+Dubai,P017,Keyboard 1,Keyboard,54,15,0,0,4860
+Abu Dhabi,P003,Laptop 3,Laptop,55,21,0,0,125125
+Abu Dhabi,P013,Headphones 1,Headphones,55,15,0,0,7425
+Sharjah,P008,Smartphone 4,Smartphone,56,24,0,0,75600
+Sharjah,P021,Tablet 1,Tablet,56,15,0,0,40600
+Dubai,P005,Smartphone 1,Smartphone,60,15,0,0,76500
+Sharjah,P006,Smartphone 2,Smartphone,60,18,0,0,78000
+Sharjah,P018,Keyboard 2,Keyboard,61,18,0,0,7015
+Sharjah,P002,Laptop 2,Laptop,62,18,0,0,139500
+Dubai,P020,Keyboard 4,Keyboard,64,24,0,0,10560
+Sharjah,P003,Laptop 3,Laptop,65,21,0,0,147875
+Sharjah,P019,Keyboard 3,Keyboard,65,21,0,0,9100
+Sharjah,P001,Laptop 1,Laptop,67,15,0,0,149075
+Dubai,P024,Tablet 4,Tablet,69,24,0,0,55200
+Abu Dhabi,P011,Monitor 3,Monitor,69,21,0,0,41745
+Dubai,P015,Headphones 3,Headphones,70,21,0,0,12950
+Dubai,P022,Tablet 2,Tablet,70,18,0,0,52500
+Abu Dhabi,P009,Monitor 1,Monitor,70,15,0,0,38850
+Dubai,P019,Keyboard 3,Keyboard,73,21,0,0,10220
+Abu Dhabi,P006,Smartphone 2,Smartphone,74,18,0,0,96200
+Dubai,P007,Smartphone 3,Smartphone,77,21,0,0,102025
+Abu Dhabi,P022,Tablet 2,Tablet,79,18,0,0,59250
+Dubai,P009,Monitor 1,Monitor,81,15,0,0,44955
+Dubai,P012,Monitor 4,Monitor,83,24,0,0,52290
+Abu Dhabi,P012,Monitor 4,Monitor,85,24,0,0,53550
+Abu Dhabi,P015,Headphones 3,Headphones,85,21,0,0,15725
+Sharjah,P014,Headphones 2,Headphones,89,18,0,0,14240

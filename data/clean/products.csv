@@ -1,0 +1,25 @@
+product_id,category,product,unit_price,unit_cost,reorder_level
+P001,Laptop,Laptop 1,3250,2225,15
+P002,Laptop,Laptop 2,3300,2250,18
+P003,Laptop,Laptop 3,3350,2275,21
+P004,Laptop,Laptop 4,3400,2300,24
+P005,Smartphone,Smartphone 1,1850,1275,15
+P006,Smartphone,Smartphone 2,1900,1300,18
+P007,Smartphone,Smartphone 3,1950,1325,21
+P008,Smartphone,Smartphone 4,2000,1350,24
+P009,Monitor,Monitor 1,900,555,15
+P010,Monitor,Monitor 2,950,580,18
+P011,Monitor,Monitor 3,1000,605,21
+P012,Monitor,Monitor 4,1050,630,24
+P013,Headphones,Headphones 1,290,135,15
+P014,Headphones,Headphones 2,340,160,18
+P015,Headphones,Headphones 3,390,185,21
+P016,Headphones,Headphones 4,440,210,24
+P017,Keyboard,Keyboard 1,170,90,15
+P018,Keyboard,Keyboard 2,220,115,18
+P019,Keyboard,Keyboard 3,270,140,21
+P020,Keyboard,Keyboard 4,320,165,24
+P021,Tablet,Tablet 1,1150,725,15
+P022,Tablet,Tablet 2,1200,750,18
+P023,Tablet,Tablet 3,1250,775,21
+P024,Tablet,Tablet 4,1300,800,24

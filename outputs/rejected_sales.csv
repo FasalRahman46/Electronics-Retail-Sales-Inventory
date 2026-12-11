@@ -1,0 +1,2 @@
+sale_id,date,store,product_id,quantity,discount_pct
+BAD001,2025-11-27,Dubai,P013,-2,0.1

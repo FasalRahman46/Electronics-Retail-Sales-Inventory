@@ -1,0 +1,865 @@
+snapshot_date,store,product_id,stock_on_hand,category,product,unit_price,unit_cost,reorder_level,low_stock,stockout,stock_value
+2025-01-31,Dubai,P001,34,Laptop,Laptop 1,3250,2225,15,0,0,75650
+2025-01-31,Dubai,P002,54,Laptop,Laptop 2,3300,2250,18,0,0,121500
+2025-01-31,Dubai,P003,37,Laptop,Laptop 3,3350,2275,21,0,0,84175
+2025-01-31,Dubai,P004,51,Laptop,Laptop 4,3400,2300,24,0,0,117300
+2025-01-31,Dubai,P005,41,Smartphone,Smartphone 1,1850,1275,15,0,0,52275
+2025-01-31,Dubai,P006,69,Smartphone,Smartphone 2,1900,1300,18,0,0,89700
+2025-01-31,Dubai,P007,70,Smartphone,Smartphone 3,1950,1325,21,0,0,92750
+2025-01-31,Dubai,P008,1,Smartphone,Smartphone 4,2000,1350,24,1,0,1350
+2025-01-31,Dubai,P009,13,Monitor,Monitor 1,900,555,15,1,0,7215
+2025-01-31,Dubai,P010,58,Monitor,Monitor 2,950,580,18,0,0,33640
+2025-01-31,Dubai,P011,48,Monitor,Monitor 3,1000,605,21,0,0,29040
+2025-01-31,Dubai,P012,69,Monitor,Monitor 4,1050,630,24,0,0,43470
+2025-01-31,Dubai,P013,22,Headphones,Headphones 1,290,135,15,0,0,2970
+2025-01-31,Dubai,P014,59,Headphones,Headphones 2,340,160,18,0,0,9440
+2025-01-31,Dubai,P015,20,Headphones,Headphones 3,390,185,21,1,0,3700
+2025-01-31,Dubai,P016,74,Headphones,Headphones 4,440,210,24,0,0,15540
+2025-01-31,Dubai,P017,72,Keyboard,Keyboard 1,170,90,15,0,0,6480
+2025-01-31,Dubai,P018,41,Keyboard,Keyboard 2,220,115,18,0,0,4715
+2025-01-31,Dubai,P019,80,Keyboard,Keyboard 3,270,140,21,0,0,11200
+2025-01-31,Dubai,P020,86,Keyboard,Keyboard 4,320,165,24,0,0,14190
+2025-01-31,Dubai,P021,69,Tablet,Tablet 1,1150,725,15,0,0,50025
+2025-01-31,Dubai,P022,69,Tablet,Tablet 2,1200,750,18,0,0,51750
+2025-01-31,Dubai,P023,50,Tablet,Tablet 3,1250,775,21,0,0,38750
+2025-01-31,Dubai,P024,46,Tablet,Tablet 4,1300,800,24,0,0,36800
+2025-01-31,Abu Dhabi,P001,74,Laptop,Laptop 1,3250,2225,15,0,0,164650
+2025-01-31,Abu Dhabi,P002,61,Laptop,Laptop 2,3300,2250,18,0,0,137250
+2025-01-31,Abu Dhabi,P003,42,Laptop,Laptop 3,3350,2275,21,0,0,95550
+2025-01-31,Abu Dhabi,P004,24,Laptop,Laptop 4,3400,2300,24,1,0,55200
+2025-01-31,Abu Dhabi,P005,85,Smartphone,Smartphone 1,1850,1275,15,0,0,108375
+2025-01-31,Abu Dhabi,P006,17,Smartphone,Smartphone 2,1900,1300,18,1,0,22100
+2025-01-31,Abu Dhabi,P007,46,Smartphone,Smartphone 3,1950,1325,21,0,0,60950
+2025-01-31,Abu Dhabi,P008,72,Smartphone,Smartphone 4,2000,1350,24,0,0,97200
+2025-01-31,Abu Dhabi,P009,41,Monitor,Monitor 1,900,555,15,0,0,22755
+2025-01-31,Abu Dhabi,P010,36,Monitor,Monitor 2,950,580,18,0,0,20880
+2025-01-31,Abu Dhabi,P011,1,Monitor,Monitor 3,1000,605,21,1,0,605
+2025-01-31,Abu Dhabi,P012,76,Monitor,Monitor 4,1050,630,24,0,0,47880
+2025-01-31,Abu Dhabi,P013,29,Headphones,Headphones 1,290,135,15,0,0,3915
+2025-01-31,Abu Dhabi,P014,21,Headphones,Headphones 2,340,160,18,0,0,3360
+2025-01-31,Abu Dhabi,P015,17,Headphones,Headphones 3,390,185,21,1,0,3145
+2025-01-31,Abu Dhabi,P016,19,Headphones,Headphones 4,440,210,24,1,0,3990
+2025-01-31,Abu Dhabi,P017,5,Keyboard,Keyboard 1,170,90,15,1,0,450
+2025-01-31,Abu Dhabi,P018,23,Keyboard,Keyboard 2,220,115,18,0,0,2645
+2025-01-31,Abu Dhabi,P019,25,Keyboard,Keyboard 3,270,140,21,0,0,3500
+2025-01-31,Abu Dhabi,P020,13,Keyboard,Keyboard 4,320,165,24,1,0,2145
+2025-01-31,Abu Dhabi,P021,35,Tablet,Tablet 1,1150,725,15,0,0,25375
+2025-01-31,Abu Dhabi,P022,74,Tablet,Tablet 2,1200,750,18,0,0,55500
+2025-01-31,Abu Dhabi,P023,2,Tablet,Tablet 3,1250,775,21,1,0,1550
+2025-01-31,Abu Dhabi,P024,84,Tablet,Tablet 4,1300,800,24,0,0,67200
+2025-01-31,Sharjah,P001,72,Laptop,Laptop 1,3250,2225,15,0,0,160200
+2025-01-31,Sharjah,P002,14,Laptop,Laptop 2,3300,2250,18,1,0,31500
+2025-01-31,Sharjah,P003,56,Laptop,Laptop 3,3350,2275,21,0,0,127400
+2025-01-31,Sharjah,P004,63,Laptop,Laptop 4,3400,2300,24,0,0,144900
+2025-01-31,Sharjah,P005,21,Smartphone,Smartphone 1,1850,1275,15,0,0,26775
+2025-01-31,Sharjah,P006,77,Smartphone,Smartphone 2,1900,1300,18,0,0,100100
+2025-01-31,Sharjah,P007,12,Smartphone,Smartphone 3,1950,1325,21,1,0,15900
+2025-01-31,Sharjah,P008,61,Smartphone,Smartphone 4,2000,1350,24,0,0,82350
+2025-01-31,Sharjah,P009,57,Monitor,Monitor 1,900,555,15,0,0,31635
+2025-01-31,Sharjah,P010,16,Monitor,Monitor 2,950,580,18,1,0,9280
+2025-01-31,Sharjah,P011,70,Monitor,Monitor 3,1000,605,21,0,0,42350
+2025-01-31,Sharjah,P012,35,Monitor,Monitor 4,1050,630,24,0,0,22050
+2025-01-31,Sharjah,P013,6,Headphones,Headphones 1,290,135,15,1,0,810
+2025-01-31,Sharjah,P014,18,Headphones,Headphones 2,340,160,18,1,0,2880
+2025-01-31,Sharjah,P015,22,Headphones,Headphones 3,390,185,21,0,0,4070
+2025-01-31,Sharjah,P016,60,Headphones,Headphones 4,440,210,24,0,0,12600
+2025-01-31,Sharjah,P017,36,Keyboard,Keyboard 1,170,90,15,0,0,3240
+2025-01-31,Sharjah,P018,85,Keyboard,Keyboard 2,220,115,18,0,0,9775
+2025-01-31,Sharjah,P019,39,Keyboard,Keyboard 3,270,140,21,0,0,5460
+2025-01-31,Sharjah,P020,88,Keyboard,Keyboard 4,320,165,24,0,0,14520
+2025-01-31,Sharjah,P021,3,Tablet,Tablet 1,1150,725,15,1,0,2175
+2025-01-31,Sharjah,P022,52,Tablet,Tablet 2,1200,750,18,0,0,39000
+2025-01-31,Sharjah,P023,64,Tablet,Tablet 3,1250,775,21,0,0,49600
+2025-01-31,Sharjah,P024,79,Tablet,Tablet 4,1300,800,24,0,0,63200
+2025-02-28,Dubai,P001,1,Laptop,Laptop 1,3250,2225,15,1,0,2225
+2025-02-28,Dubai,P002,55,Laptop,Laptop 2,3300,2250,18,0,0,123750
+2025-02-28,Dubai,P003,25,Laptop,Laptop 3,3350,2275,21,0,0,56875
+2025-02-28,Dubai,P004,88,Laptop,Laptop 4,3400,2300,24,0,0,202400
+2025-02-28,Dubai,P005,82,Smartphone,Smartphone 1,1850,1275,15,0,0,104550
+2025-02-28,Dubai,P006,1,Smartphone,Smartphone 2,1900,1300,18,1,0,1300
+2025-02-28,Dubai,P007,28,Smartphone,Smartphone 3,1950,1325,21,0,0,37100
+2025-02-28,Dubai,P008,38,Smartphone,Smartphone 4,2000,1350,24,0,0,51300
+2025-02-28,Dubai,P009,85,Monitor,Monitor 1,900,555,15,0,0,47175
+2025-02-28,Dubai,P010,67,Monitor,Monitor 2,950,580,18,0,0,38860
+2025-02-28,Dubai,P011,22,Monitor,Monitor 3,1000,605,21,0,0,13310
+2025-02-28,Dubai,P012,28,Monitor,Monitor 4,1050,630,24,0,0,17640
+2025-02-28,Dubai,P013,65,Headphones,Headphones 1,290,135,15,0,0,8775
+2025-02-28,Dubai,P014,51,Headphones,Headphones 2,340,160,18,0,0,8160
+2025-02-28,Dubai,P015,80,Headphones,Headphones 3,390,185,21,0,0,14800
+2025-02-28,Dubai,P016,0,Headphones,Headphones 4,440,210,24,1,1,0
+2025-02-28,Dubai,P017,64,Keyboard,Keyboard 1,170,90,15,0,0,5760
+2025-02-28,Dubai,P018,35,Keyboard,Keyboard 2,220,115,18,0,0,4025
+2025-02-28,Dubai,P019,14,Keyboard,Keyboard 3,270,140,21,1,0,1960
+2025-02-28,Dubai,P020,51,Keyboard,Keyboard 4,320,165,24,0,0,8415
+2025-02-28,Dubai,P021,61,Tablet,Tablet 1,1150,725,15,0,0,44225
+2025-02-28,Dubai,P022,44,Tablet,Tablet 2,1200,750,18,0,0,33000
+2025-02-28,Dubai,P023,22,Tablet,Tablet 3,1250,775,21,0,0,17050
+2025-02-28,Dubai,P024,73,Tablet,Tablet 4,1300,800,24,0,0,58400
+2025-02-28,Abu Dhabi,P001,49,Laptop,Laptop 1,3250,2225,15,0,0,109025
+2025-02-28,Abu Dhabi,P002,70,Laptop,Laptop 2,3300,2250,18,0,0,157500
+2025-02-28,Abu Dhabi,P003,7,Laptop,Laptop 3,3350,2275,21,1,0,15925
+2025-02-28,Abu Dhabi,P004,69,Laptop,Laptop 4,3400,2300,24,0,0,158700
+2025-02-28,Abu Dhabi,P005,44,Smartphone,Smartphone 1,1850,1275,15,0,0,56100
+2025-02-28,Abu Dhabi,P006,32,Smartphone,Smartphone 2,1900,1300,18,0,0,41600
+2025-02-28,Abu Dhabi,P007,9,Smartphone,Smartphone 3,1950,1325,21,1,0,11925
+2025-02-28,Abu Dhabi,P008,58,Smartphone,Smartphone 4,2000,1350,24,0,0,78300
+2025-02-28,Abu Dhabi,P009,73,Monitor,Monitor 1,900,555,15,0,0,40515
+2025-02-28,Abu Dhabi,P010,10,Monitor,Monitor 2,950,580,18,1,0,5800
+2025-02-28,Abu Dhabi,P011,72,Monitor,Monitor 3,1000,605,21,0,0,43560
+2025-02-28,Abu Dhabi,P012,7,Monitor,Monitor 4,1050,630,24,1,0,4410
+2025-02-28,Abu Dhabi,P013,9,Headphones,Headphones 1,290,135,15,1,0,1215
+2025-02-28,Abu Dhabi,P014,16,Headphones,Headphones 2,340,160,18,1,0,2560
+2025-02-28,Abu Dhabi,P015,33,Headphones,Headphones 3,390,185,21,0,0,6105
+2025-02-28,Abu Dhabi,P016,22,Headphones,Headphones 4,440,210,24,1,0,4620
+2025-02-28,Abu Dhabi,P017,76,Keyboard,Keyboard 1,170,90,15,0,0,6840
+2025-02-28,Abu Dhabi,P018,64,Keyboard,Keyboard 2,220,115,18,0,0,7360
+2025-02-28,Abu Dhabi,P019,67,Keyboard,Keyboard 3,270,140,21,0,0,9380
+2025-02-28,Abu Dhabi,P020,42,Keyboard,Keyboard 4,320,165,24,0,0,6930
+2025-02-28,Abu Dhabi,P021,14,Tablet,Tablet 1,1150,725,15,1,0,10150
+2025-02-28,Abu Dhabi,P022,43,Tablet,Tablet 2,1200,750,18,0,0,32250
+2025-02-28,Abu Dhabi,P023,80,Tablet,Tablet 3,1250,775,21,0,0,62000
+2025-02-28,Abu Dhabi,P024,86,Tablet,Tablet 4,1300,800,24,0,0,68800
+2025-02-28,Sharjah,P001,26,Laptop,Laptop 1,3250,2225,15,0,0,57850
+2025-02-28,Sharjah,P002,23,Laptop,Laptop 2,3300,2250,18,0,0,51750
+2025-02-28,Sharjah,P003,27,Laptop,Laptop 3,3350,2275,21,0,0,61425
+2025-02-28,Sharjah,P004,39,Laptop,Laptop 4,3400,2300,24,0,0,89700
+2025-02-28,Sharjah,P005,17,Smartphone,Smartphone 1,1850,1275,15,0,0,21675
+2025-02-28,Sharjah,P006,25,Smartphone,Smartphone 2,1900,1300,18,0,0,32500
+2025-02-28,Sharjah,P007,23,Smartphone,Smartphone 3,1950,1325,21,0,0,30475
+2025-02-28,Sharjah,P008,75,Smartphone,Smartphone 4,2000,1350,24,0,0,101250
+2025-02-28,Sharjah,P009,25,Monitor,Monitor 1,900,555,15,0,0,13875
+2025-02-28,Sharjah,P010,23,Monitor,Monitor 2,950,580,18,0,0,13340
+2025-02-28,Sharjah,P011,63,Monitor,Monitor 3,1000,605,21,0,0,38115
+2025-02-28,Sharjah,P012,84,Monitor,Monitor 4,1050,630,24,0,0,52920
+2025-02-28,Sharjah,P013,58,Headphones,Headphones 1,290,135,15,0,0,7830
+2025-02-28,Sharjah,P014,32,Headphones,Headphones 2,340,160,18,0,0,5120
+2025-02-28,Sharjah,P015,74,Headphones,Headphones 3,390,185,21,0,0,13690
+2025-02-28,Sharjah,P016,11,Headphones,Headphones 4,440,210,24,1,0,2310
+2025-02-28,Sharjah,P017,35,Keyboard,Keyboard 1,170,90,15,0,0,3150
+2025-02-28,Sharjah,P018,80,Keyboard,Keyboard 2,220,115,18,0,0,9200
+2025-02-28,Sharjah,P019,69,Keyboard,Keyboard 3,270,140,21,0,0,9660
+2025-02-28,Sharjah,P020,62,Keyboard,Keyboard 4,320,165,24,0,0,10230
+2025-02-28,Sharjah,P021,29,Tablet,Tablet 1,1150,725,15,0,0,21025
+2025-02-28,Sharjah,P022,19,Tablet,Tablet 2,1200,750,18,0,0,14250
+2025-02-28,Sharjah,P023,31,Tablet,Tablet 3,1250,775,21,0,0,24025
+2025-02-28,Sharjah,P024,87,Tablet,Tablet 4,1300,800,24,0,0,69600
+2025-03-31,Dubai,P001,48,Laptop,Laptop 1,3250,2225,15,0,0,106800
+2025-03-31,Dubai,P002,44,Laptop,Laptop 2,3300,2250,18,0,0,99000
+2025-03-31,Dubai,P003,18,Laptop,Laptop 3,3350,2275,21,1,0,40950
+2025-03-31,Dubai,P004,37,Laptop,Laptop 4,3400,2300,24,0,0,85100
+2025-03-31,Dubai,P005,74,Smartphone,Smartphone 1,1850,1275,15,0,0,94350
+2025-03-31,Dubai,P006,89,Smartphone,Smartphone 2,1900,1300,18,0,0,115700
+2025-03-31,Dubai,P007,17,Smartphone,Smartphone 3,1950,1325,21,1,0,22525
+2025-03-31,Dubai,P008,60,Smartphone,Smartphone 4,2000,1350,24,0,0,81000
+2025-03-31,Dubai,P009,39,Monitor,Monitor 1,900,555,15,0,0,21645
+2025-03-31,Dubai,P010,27,Monitor,Monitor 2,950,580,18,0,0,15660
+2025-03-31,Dubai,P011,70,Monitor,Monitor 3,1000,605,21,0,0,42350
+2025-03-31,Dubai,P012,32,Monitor,Monitor 4,1050,630,24,0,0,20160
+2025-03-31,Dubai,P013,3,Headphones,Headphones 1,290,135,15,1,0,405
+2025-03-31,Dubai,P014,11,Headphones,Headphones 2,340,160,18,1,0,1760
+2025-03-31,Dubai,P015,37,Headphones,Headphones 3,390,185,21,0,0,6845
+2025-03-31,Dubai,P016,30,Headphones,Headphones 4,440,210,24,0,0,6300
+2025-03-31,Dubai,P017,71,Keyboard,Keyboard 1,170,90,15,0,0,6390
+2025-03-31,Dubai,P018,84,Keyboard,Keyboard 2,220,115,18,0,0,9660
+2025-03-31,Dubai,P019,11,Keyboard,Keyboard 3,270,140,21,1,0,1540
+2025-03-31,Dubai,P020,69,Keyboard,Keyboard 4,320,165,24,0,0,11385
+2025-03-31,Dubai,P021,78,Tablet,Tablet 1,1150,725,15,0,0,56550
+2025-03-31,Dubai,P022,24,Tablet,Tablet 2,1200,750,18,0,0,18000
+2025-03-31,Dubai,P023,69,Tablet,Tablet 3,1250,775,21,0,0,53475
+2025-03-31,Dubai,P024,16,Tablet,Tablet 4,1300,800,24,1,0,12800
+2025-03-31,Abu Dhabi,P001,45,Laptop,Laptop 1,3250,2225,15,0,0,100125
+2025-03-31,Abu Dhabi,P002,52,Laptop,Laptop 2,3300,2250,18,0,0,117000
+2025-03-31,Abu Dhabi,P003,53,Laptop,Laptop 3,3350,2275,21,0,0,120575
+2025-03-31,Abu Dhabi,P004,73,Laptop,Laptop 4,3400,2300,24,0,0,167900
+2025-03-31,Abu Dhabi,P005,79,Smartphone,Smartphone 1,1850,1275,15,0,0,100725
+2025-03-31,Abu Dhabi,P006,41,Smartphone,Smartphone 2,1900,1300,18,0,0,53300
+2025-03-31,Abu Dhabi,P007,6,Smartphone,Smartphone 3,1950,1325,21,1,0,7950
+2025-03-31,Abu Dhabi,P008,32,Smartphone,Smartphone 4,2000,1350,24,0,0,43200
+2025-03-31,Abu Dhabi,P009,62,Monitor,Monitor 1,900,555,15,0,0,34410
+2025-03-31,Abu Dhabi,P010,47,Monitor,Monitor 2,950,580,18,0,0,27260
+2025-03-31,Abu Dhabi,P011,22,Monitor,Monitor 3,1000,605,21,0,0,13310
+2025-03-31,Abu Dhabi,P012,77,Monitor,Monitor 4,1050,630,24,0,0,48510
+2025-03-31,Abu Dhabi,P013,25,Headphones,Headphones 1,290,135,15,0,0,3375
+2025-03-31,Abu Dhabi,P014,54,Headphones,Headphones 2,340,160,18,0,0,8640
+2025-03-31,Abu Dhabi,P015,68,Headphones,Headphones 3,390,185,21,0,0,12580
+2025-03-31,Abu Dhabi,P016,60,Headphones,Headphones 4,440,210,24,0,0,12600
+2025-03-31,Abu Dhabi,P017,35,Keyboard,Keyboard 1,170,90,15,0,0,3150
+2025-03-31,Abu Dhabi,P018,5,Keyboard,Keyboard 2,220,115,18,1,0,575
+2025-03-31,Abu Dhabi,P019,42,Keyboard,Keyboard 3,270,140,21,0,0,5880
+2025-03-31,Abu Dhabi,P020,77,Keyboard,Keyboard 4,320,165,24,0,0,12705
+2025-03-31,Abu Dhabi,P021,57,Tablet,Tablet 1,1150,725,15,0,0,41325
+2025-03-31,Abu Dhabi,P022,45,Tablet,Tablet 2,1200,750,18,0,0,33750
+2025-03-31,Abu Dhabi,P023,57,Tablet,Tablet 3,1250,775,21,0,0,44175
+2025-03-31,Abu Dhabi,P024,29,Tablet,Tablet 4,1300,800,24,0,0,23200
+2025-03-31,Sharjah,P001,70,Laptop,Laptop 1,3250,2225,15,0,0,155750
+2025-03-31,Sharjah,P002,79,Laptop,Laptop 2,3300,2250,18,0,0,177750
+2025-03-31,Sharjah,P003,7,Laptop,Laptop 3,3350,2275,21,1,0,15925
+2025-03-31,Sharjah,P004,79,Laptop,Laptop 4,3400,2300,24,0,0,181700
+2025-03-31,Sharjah,P005,24,Smartphone,Smartphone 1,1850,1275,15,0,0,30600
+2025-03-31,Sharjah,P006,45,Smartphone,Smartphone 2,1900,1300,18,0,0,58500
+2025-03-31,Sharjah,P007,60,Smartphone,Smartphone 3,1950,1325,21,0,0,79500
+2025-03-31,Sharjah,P008,68,Smartphone,Smartphone 4,2000,1350,24,0,0,91800
+2025-03-31,Sharjah,P009,61,Monitor,Monitor 1,900,555,15,0,0,33855
+2025-03-31,Sharjah,P010,85,Monitor,Monitor 2,950,580,18,0,0,49300
+2025-03-31,Sharjah,P011,33,Monitor,Monitor 3,1000,605,21,0,0,19965
+2025-03-31,Sharjah,P012,72,Monitor,Monitor 4,1050,630,24,0,0,45360
+2025-03-31,Sharjah,P013,51,Headphones,Headphones 1,290,135,15,0,0,6885
+2025-03-31,Sharjah,P014,12,Headphones,Headphones 2,340,160,18,1,0,1920
+2025-03-31,Sharjah,P015,15,Headphones,Headphones 3,390,185,21,1,0,2775
+2025-03-31,Sharjah,P016,69,Headphones,Headphones 4,440,210,24,0,0,14490
+2025-03-31,Sharjah,P017,33,Keyboard,Keyboard 1,170,90,15,0,0,2970
+2025-03-31,Sharjah,P018,2,Keyboard,Keyboard 2,220,115,18,1,0,230
+2025-03-31,Sharjah,P019,58,Keyboard,Keyboard 3,270,140,21,0,0,8120
+2025-03-31,Sharjah,P020,60,Keyboard,Keyboard 4,320,165,24,0,0,9900
+2025-03-31,Sharjah,P021,67,Tablet,Tablet 1,1150,725,15,0,0,48575
+2025-03-31,Sharjah,P022,6,Tablet,Tablet 2,1200,750,18,1,0,4500
+2025-03-31,Sharjah,P023,39,Tablet,Tablet 3,1250,775,21,0,0,30225
+2025-03-31,Sharjah,P024,21,Tablet,Tablet 4,1300,800,24,1,0,16800
+2025-04-30,Dubai,P001,60,Laptop,Laptop 1,3250,2225,15,0,0,133500
+2025-04-30,Dubai,P002,66,Laptop,Laptop 2,3300,2250,18,0,0,148500
+2025-04-30,Dubai,P003,56,Laptop,Laptop 3,3350,2275,21,0,0,127400
+2025-04-30,Dubai,P004,77,Laptop,Laptop 4,3400,2300,24,0,0,177100
+2025-04-30,Dubai,P005,59,Smartphone,Smartphone 1,1850,1275,15,0,0,75225
+2025-04-30,Dubai,P006,70,Smartphone,Smartphone 2,1900,1300,18,0,0,91000
+2025-04-30,Dubai,P007,46,Smartphone,Smartphone 3,1950,1325,21,0,0,60950
+2025-04-30,Dubai,P008,57,Smartphone,Smartphone 4,2000,1350,24,0,0,76950
+2025-04-30,Dubai,P009,25,Monitor,Monitor 1,900,555,15,0,0,13875
+2025-04-30,Dubai,P010,51,Monitor,Monitor 2,950,580,18,0,0,29580
+2025-04-30,Dubai,P011,83,Monitor,Monitor 3,1000,605,21,0,0,50215
+2025-04-30,Dubai,P012,24,Monitor,Monitor 4,1050,630,24,1,0,15120
+2025-04-30,Dubai,P013,74,Headphones,Headphones 1,290,135,15,0,0,9990
+2025-04-30,Dubai,P014,12,Headphones,Headphones 2,340,160,18,1,0,1920
+2025-04-30,Dubai,P015,54,Headphones,Headphones 3,390,185,21,0,0,9990
+2025-04-30,Dubai,P016,5,Headphones,Headphones 4,440,210,24,1,0,1050
+2025-04-30,Dubai,P017,34,Keyboard,Keyboard 1,170,90,15,0,0,3060
+2025-04-30,Dubai,P018,67,Keyboard,Keyboard 2,220,115,18,0,0,7705
+2025-04-30,Dubai,P019,86,Keyboard,Keyboard 3,270,140,21,0,0,12040
+2025-04-30,Dubai,P020,80,Keyboard,Keyboard 4,320,165,24,0,0,13200
+2025-04-30,Dubai,P021,89,Tablet,Tablet 1,1150,725,15,0,0,64525
+2025-04-30,Dubai,P022,1,Tablet,Tablet 2,1200,750,18,1,0,750
+2025-04-30,Dubai,P023,63,Tablet,Tablet 3,1250,775,21,0,0,48825
+2025-04-30,Dubai,P024,18,Tablet,Tablet 4,1300,800,24,1,0,14400
+2025-04-30,Abu Dhabi,P001,0,Laptop,Laptop 1,3250,2225,15,1,1,0
+2025-04-30,Abu Dhabi,P002,13,Laptop,Laptop 2,3300,2250,18,1,0,29250
+2025-04-30,Abu Dhabi,P003,89,Laptop,Laptop 3,3350,2275,21,0,0,202475
+2025-04-30,Abu Dhabi,P004,0,Laptop,Laptop 4,3400,2300,24,1,1,0
+2025-04-30,Abu Dhabi,P005,21,Smartphone,Smartphone 1,1850,1275,15,0,0,26775
+2025-04-30,Abu Dhabi,P006,27,Smartphone,Smartphone 2,1900,1300,18,0,0,35100
+2025-04-30,Abu Dhabi,P007,59,Smartphone,Smartphone 3,1950,1325,21,0,0,78175
+2025-04-30,Abu Dhabi,P008,46,Smartphone,Smartphone 4,2000,1350,24,0,0,62100
+2025-04-30,Abu Dhabi,P009,25,Monitor,Monitor 1,900,555,15,0,0,13875
+2025-04-30,Abu Dhabi,P010,52,Monitor,Monitor 2,950,580,18,0,0,30160
+2025-04-30,Abu Dhabi,P011,40,Monitor,Monitor 3,1000,605,21,0,0,24200
+2025-04-30,Abu Dhabi,P012,14,Monitor,Monitor 4,1050,630,24,1,0,8820
+2025-04-30,Abu Dhabi,P013,73,Headphones,Headphones 1,290,135,15,0,0,9855
+2025-04-30,Abu Dhabi,P014,36,Headphones,Headphones 2,340,160,18,0,0,5760
+2025-04-30,Abu Dhabi,P015,80,Headphones,Headphones 3,390,185,21,0,0,14800
+2025-04-30,Abu Dhabi,P016,30,Headphones,Headphones 4,440,210,24,0,0,6300
+2025-04-30,Abu Dhabi,P017,30,Keyboard,Keyboard 1,170,90,15,0,0,2700
+2025-04-30,Abu Dhabi,P018,80,Keyboard,Keyboard 2,220,115,18,0,0,9200
+2025-04-30,Abu Dhabi,P019,35,Keyboard,Keyboard 3,270,140,21,0,0,4900
+2025-04-30,Abu Dhabi,P020,50,Keyboard,Keyboard 4,320,165,24,0,0,8250
+2025-04-30,Abu Dhabi,P021,8,Tablet,Tablet 1,1150,725,15,1,0,5800
+2025-04-30,Abu Dhabi,P022,70,Tablet,Tablet 2,1200,750,18,0,0,52500
+2025-04-30,Abu Dhabi,P023,26,Tablet,Tablet 3,1250,775,21,0,0,20150
+2025-04-30,Abu Dhabi,P024,67,Tablet,Tablet 4,1300,800,24,0,0,53600
+2025-04-30,Sharjah,P001,25,Laptop,Laptop 1,3250,2225,15,0,0,55625
+2025-04-30,Sharjah,P002,43,Laptop,Laptop 2,3300,2250,18,0,0,96750
+2025-04-30,Sharjah,P003,1,Laptop,Laptop 3,3350,2275,21,1,0,2275
+2025-04-30,Sharjah,P004,17,Laptop,Laptop 4,3400,2300,24,1,0,39100
+2025-04-30,Sharjah,P005,12,Smartphone,Smartphone 1,1850,1275,15,1,0,15300
+2025-04-30,Sharjah,P006,24,Smartphone,Smartphone 2,1900,1300,18,0,0,31200
+2025-04-30,Sharjah,P007,54,Smartphone,Smartphone 3,1950,1325,21,0,0,71550
+2025-04-30,Sharjah,P008,55,Smartphone,Smartphone 4,2000,1350,24,0,0,74250
+2025-04-30,Sharjah,P009,35,Monitor,Monitor 1,900,555,15,0,0,19425
+2025-04-30,Sharjah,P010,0,Monitor,Monitor 2,950,580,18,1,1,0
+2025-04-30,Sharjah,P011,4,Monitor,Monitor 3,1000,605,21,1,0,2420
+2025-04-30,Sharjah,P012,70,Monitor,Monitor 4,1050,630,24,0,0,44100
+2025-04-30,Sharjah,P013,65,Headphones,Headphones 1,290,135,15,0,0,8775
+2025-04-30,Sharjah,P014,14,Headphones,Headphones 2,340,160,18,1,0,2240
+2025-04-30,Sharjah,P015,71,Headphones,Headphones 3,390,185,21,0,0,13135
+2025-04-30,Sharjah,P016,73,Headphones,Headphones 4,440,210,24,0,0,15330
+2025-04-30,Sharjah,P017,22,Keyboard,Keyboard 1,170,90,15,0,0,1980
+2025-04-30,Sharjah,P018,23,Keyboard,Keyboard 2,220,115,18,0,0,2645
+2025-04-30,Sharjah,P019,43,Keyboard,Keyboard 3,270,140,21,0,0,6020
+2025-04-30,Sharjah,P020,81,Keyboard,Keyboard 4,320,165,24,0,0,13365
+2025-04-30,Sharjah,P021,51,Tablet,Tablet 1,1150,725,15,0,0,36975
+2025-04-30,Sharjah,P022,71,Tablet,Tablet 2,1200,750,18,0,0,53250
+2025-04-30,Sharjah,P023,8,Tablet,Tablet 3,1250,775,21,1,0,6200
+2025-04-30,Sharjah,P024,27,Tablet,Tablet 4,1300,800,24,0,0,21600
+2025-05-31,Dubai,P001,0,Laptop,Laptop 1,3250,2225,15,1,1,0
+2025-05-31,Dubai,P002,6,Laptop,Laptop 2,3300,2250,18,1,0,13500
+2025-05-31,Dubai,P003,59,Laptop,Laptop 3,3350,2275,21,0,0,134225
+2025-05-31,Dubai,P004,49,Laptop,Laptop 4,3400,2300,24,0,0,112700
+2025-05-31,Dubai,P005,13,Smartphone,Smartphone 1,1850,1275,15,1,0,16575
+2025-05-31,Dubai,P006,51,Smartphone,Smartphone 2,1900,1300,18,0,0,66300
+2025-05-31,Dubai,P007,11,Smartphone,Smartphone 3,1950,1325,21,1,0,14575
+2025-05-31,Dubai,P008,15,Smartphone,Smartphone 4,2000,1350,24,1,0,20250
+2025-05-31,Dubai,P009,57,Monitor,Monitor 1,900,555,15,0,0,31635
+2025-05-31,Dubai,P010,84,Monitor,Monitor 2,950,580,18,0,0,48720
+2025-05-31,Dubai,P011,81,Monitor,Monitor 3,1000,605,21,0,0,49005
+2025-05-31,Dubai,P012,29,Monitor,Monitor 4,1050,630,24,0,0,18270
+2025-05-31,Dubai,P013,37,Headphones,Headphones 1,290,135,15,0,0,4995
+2025-05-31,Dubai,P014,77,Headphones,Headphones 2,340,160,18,0,0,12320
+2025-05-31,Dubai,P015,20,Headphones,Headphones 3,390,185,21,1,0,3700
+2025-05-31,Dubai,P016,15,Headphones,Headphones 4,440,210,24,1,0,3150
+2025-05-31,Dubai,P017,43,Keyboard,Keyboard 1,170,90,15,0,0,3870
+2025-05-31,Dubai,P018,26,Keyboard,Keyboard 2,220,115,18,0,0,2990
+2025-05-31,Dubai,P019,44,Keyboard,Keyboard 3,270,140,21,0,0,6160
+2025-05-31,Dubai,P020,44,Keyboard,Keyboard 4,320,165,24,0,0,7260
+2025-05-31,Dubai,P021,47,Tablet,Tablet 1,1150,725,15,0,0,34075
+2025-05-31,Dubai,P022,36,Tablet,Tablet 2,1200,750,18,0,0,27000
+2025-05-31,Dubai,P023,37,Tablet,Tablet 3,1250,775,21,0,0,28675
+2025-05-31,Dubai,P024,16,Tablet,Tablet 4,1300,800,24,1,0,12800
+2025-05-31,Abu Dhabi,P001,19,Laptop,Laptop 1,3250,2225,15,0,0,42275
+2025-05-31,Abu Dhabi,P002,56,Laptop,Laptop 2,3300,2250,18,0,0,126000
+2025-05-31,Abu Dhabi,P003,50,Laptop,Laptop 3,3350,2275,21,0,0,113750
+2025-05-31,Abu Dhabi,P004,65,Laptop,Laptop 4,3400,2300,24,0,0,149500
+2025-05-31,Abu Dhabi,P005,47,Smartphone,Smartphone 1,1850,1275,15,0,0,59925
+2025-05-31,Abu Dhabi,P006,7,Smartphone,Smartphone 2,1900,1300,18,1,0,9100
+2025-05-31,Abu Dhabi,P007,54,Smartphone,Smartphone 3,1950,1325,21,0,0,71550
+2025-05-31,Abu Dhabi,P008,64,Smartphone,Smartphone 4,2000,1350,24,0,0,86400
+2025-05-31,Abu Dhabi,P009,25,Monitor,Monitor 1,900,555,15,0,0,13875
+2025-05-31,Abu Dhabi,P010,40,Monitor,Monitor 2,950,580,18,0,0,23200
+2025-05-31,Abu Dhabi,P011,1,Monitor,Monitor 3,1000,605,21,1,0,605
+2025-05-31,Abu Dhabi,P012,31,Monitor,Monitor 4,1050,630,24,0,0,19530
+2025-05-31,Abu Dhabi,P013,58,Headphones,Headphones 1,290,135,15,0,0,7830
+2025-05-31,Abu Dhabi,P014,71,Headphones,Headphones 2,340,160,18,0,0,11360
+2025-05-31,Abu Dhabi,P015,18,Headphones,Headphones 3,390,185,21,1,0,3330
+2025-05-31,Abu Dhabi,P016,74,Headphones,Headphones 4,440,210,24,0,0,15540
+2025-05-31,Abu Dhabi,P017,27,Keyboard,Keyboard 1,170,90,15,0,0,2430
+2025-05-31,Abu Dhabi,P018,47,Keyboard,Keyboard 2,220,115,18,0,0,5405
+2025-05-31,Abu Dhabi,P019,2,Keyboard,Keyboard 3,270,140,21,1,0,280
+2025-05-31,Abu Dhabi,P020,67,Keyboard,Keyboard 4,320,165,24,0,0,11055
+2025-05-31,Abu Dhabi,P021,44,Tablet,Tablet 1,1150,725,15,0,0,31900
+2025-05-31,Abu Dhabi,P022,68,Tablet,Tablet 2,1200,750,18,0,0,51000
+2025-05-31,Abu Dhabi,P023,19,Tablet,Tablet 3,1250,775,21,1,0,14725
+2025-05-31,Abu Dhabi,P024,58,Tablet,Tablet 4,1300,800,24,0,0,46400
+2025-05-31,Sharjah,P001,66,Laptop,Laptop 1,3250,2225,15,0,0,146850
+2025-05-31,Sharjah,P002,68,Laptop,Laptop 2,3300,2250,18,0,0,153000
+2025-05-31,Sharjah,P003,17,Laptop,Laptop 3,3350,2275,21,1,0,38675
+2025-05-31,Sharjah,P004,85,Laptop,Laptop 4,3400,2300,24,0,0,195500
+2025-05-31,Sharjah,P005,21,Smartphone,Smartphone 1,1850,1275,15,0,0,26775
+2025-05-31,Sharjah,P006,19,Smartphone,Smartphone 2,1900,1300,18,0,0,24700
+2025-05-31,Sharjah,P007,10,Smartphone,Smartphone 3,1950,1325,21,1,0,13250
+2025-05-31,Sharjah,P008,23,Smartphone,Smartphone 4,2000,1350,24,1,0,31050
+2025-05-31,Sharjah,P009,21,Monitor,Monitor 1,900,555,15,0,0,11655
+2025-05-31,Sharjah,P010,78,Monitor,Monitor 2,950,580,18,0,0,45240
+2025-05-31,Sharjah,P011,28,Monitor,Monitor 3,1000,605,21,0,0,16940
+2025-05-31,Sharjah,P012,76,Monitor,Monitor 4,1050,630,24,0,0,47880
+2025-05-31,Sharjah,P013,72,Headphones,Headphones 1,290,135,15,0,0,9720
+2025-05-31,Sharjah,P014,25,Headphones,Headphones 2,340,160,18,0,0,4000
+2025-05-31,Sharjah,P015,69,Headphones,Headphones 3,390,185,21,0,0,12765
+2025-05-31,Sharjah,P016,56,Headphones,Headphones 4,440,210,24,0,0,11760
+2025-05-31,Sharjah,P017,63,Keyboard,Keyboard 1,170,90,15,0,0,5670
+2025-05-31,Sharjah,P018,63,Keyboard,Keyboard 2,220,115,18,0,0,7245
+2025-05-31,Sharjah,P019,69,Keyboard,Keyboard 3,270,140,21,0,0,9660
+2025-05-31,Sharjah,P020,1,Keyboard,Keyboard 4,320,165,24,1,0,165
+2025-05-31,Sharjah,P021,53,Tablet,Tablet 1,1150,725,15,0,0,38425
+2025-05-31,Sharjah,P022,51,Tablet,Tablet 2,1200,750,18,0,0,38250
+2025-05-31,Sharjah,P023,87,Tablet,Tablet 3,1250,775,21,0,0,67425
+2025-05-31,Sharjah,P024,19,Tablet,Tablet 4,1300,800,24,1,0,15200
+2025-06-30,Dubai,P001,63,Laptop,Laptop 1,3250,2225,15,0,0,140175
+2025-06-30,Dubai,P002,60,Laptop,Laptop 2,3300,2250,18,0,0,135000
+2025-06-30,Dubai,P003,85,Laptop,Laptop 3,3350,2275,21,0,0,193375
+2025-06-30,Dubai,P004,67,Laptop,Laptop 4,3400,2300,24,0,0,154100
+2025-06-30,Dubai,P005,70,Smartphone,Smartphone 1,1850,1275,15,0,0,89250
+2025-06-30,Dubai,P006,52,Smartphone,Smartphone 2,1900,1300,18,0,0,67600
+2025-06-30,Dubai,P007,71,Smartphone,Smartphone 3,1950,1325,21,0,0,94075
+2025-06-30,Dubai,P008,14,Smartphone,Smartphone 4,2000,1350,24,1,0,18900
+2025-06-30,Dubai,P009,51,Monitor,Monitor 1,900,555,15,0,0,28305
+2025-06-30,Dubai,P010,87,Monitor,Monitor 2,950,580,18,0,0,50460
+2025-06-30,Dubai,P011,81,Monitor,Monitor 3,1000,605,21,0,0,49005
+2025-06-30,Dubai,P012,2,Monitor,Monitor 4,1050,630,24,1,0,1260
+2025-06-30,Dubai,P013,60,Headphones,Headphones 1,290,135,15,0,0,8100
+2025-06-30,Dubai,P014,59,Headphones,Headphones 2,340,160,18,0,0,9440
+2025-06-30,Dubai,P015,42,Headphones,Headphones 3,390,185,21,0,0,7770
+2025-06-30,Dubai,P016,16,Headphones,Headphones 4,440,210,24,1,0,3360
+2025-06-30,Dubai,P017,27,Keyboard,Keyboard 1,170,90,15,0,0,2430
+2025-06-30,Dubai,P018,44,Keyboard,Keyboard 2,220,115,18,0,0,5060
+2025-06-30,Dubai,P019,24,Keyboard,Keyboard 3,270,140,21,0,0,3360
+2025-06-30,Dubai,P020,56,Keyboard,Keyboard 4,320,165,24,0,0,9240
+2025-06-30,Dubai,P021,53,Tablet,Tablet 1,1150,725,15,0,0,38425
+2025-06-30,Dubai,P022,78,Tablet,Tablet 2,1200,750,18,0,0,58500
+2025-06-30,Dubai,P023,41,Tablet,Tablet 3,1250,775,21,0,0,31775
+2025-06-30,Dubai,P024,53,Tablet,Tablet 4,1300,800,24,0,0,42400
+2025-06-30,Abu Dhabi,P001,50,Laptop,Laptop 1,3250,2225,15,0,0,111250
+2025-06-30,Abu Dhabi,P002,47,Laptop,Laptop 2,3300,2250,18,0,0,105750
+2025-06-30,Abu Dhabi,P003,17,Laptop,Laptop 3,3350,2275,21,1,0,38675
+2025-06-30,Abu Dhabi,P004,2,Laptop,Laptop 4,3400,2300,24,1,0,4600
+2025-06-30,Abu Dhabi,P005,30,Smartphone,Smartphone 1,1850,1275,15,0,0,38250
+2025-06-30,Abu Dhabi,P006,86,Smartphone,Smartphone 2,1900,1300,18,0,0,111800
+2025-06-30,Abu Dhabi,P007,72,Smartphone,Smartphone 3,1950,1325,21,0,0,95400
+2025-06-30,Abu Dhabi,P008,38,Smartphone,Smartphone 4,2000,1350,24,0,0,51300
+2025-06-30,Abu Dhabi,P009,31,Monitor,Monitor 1,900,555,15,0,0,17205
+2025-06-30,Abu Dhabi,P010,73,Monitor,Monitor 2,950,580,18,0,0,42340
+2025-06-30,Abu Dhabi,P011,5,Monitor,Monitor 3,1000,605,21,1,0,3025
+2025-06-30,Abu Dhabi,P012,88,Monitor,Monitor 4,1050,630,24,0,0,55440
+2025-06-30,Abu Dhabi,P013,28,Headphones,Headphones 1,290,135,15,0,0,3780
+2025-06-30,Abu Dhabi,P014,80,Headphones,Headphones 2,340,160,18,0,0,12800
+2025-06-30,Abu Dhabi,P015,1,Headphones,Headphones 3,390,185,21,1,0,185
+2025-06-30,Abu Dhabi,P016,17,Headphones,Headphones 4,440,210,24,1,0,3570
+2025-06-30,Abu Dhabi,P017,55,Keyboard,Keyboard 1,170,90,15,0,0,4950
+2025-06-30,Abu Dhabi,P018,54,Keyboard,Keyboard 2,220,115,18,0,0,6210
+2025-06-30,Abu Dhabi,P019,60,Keyboard,Keyboard 3,270,140,21,0,0,8400
+2025-06-30,Abu Dhabi,P020,32,Keyboard,Keyboard 4,320,165,24,0,0,5280
+2025-06-30,Abu Dhabi,P021,26,Tablet,Tablet 1,1150,725,15,0,0,18850
+2025-06-30,Abu Dhabi,P022,65,Tablet,Tablet 2,1200,750,18,0,0,48750
+2025-06-30,Abu Dhabi,P023,77,Tablet,Tablet 3,1250,775,21,0,0,59675
+2025-06-30,Abu Dhabi,P024,69,Tablet,Tablet 4,1300,800,24,0,0,55200
+2025-06-30,Sharjah,P001,48,Laptop,Laptop 1,3250,2225,15,0,0,106800
+2025-06-30,Sharjah,P002,38,Laptop,Laptop 2,3300,2250,18,0,0,85500
+2025-06-30,Sharjah,P003,70,Laptop,Laptop 3,3350,2275,21,0,0,159250
+2025-06-30,Sharjah,P004,36,Laptop,Laptop 4,3400,2300,24,0,0,82800
+2025-06-30,Sharjah,P005,40,Smartphone,Smartphone 1,1850,1275,15,0,0,51000
+2025-06-30,Sharjah,P006,29,Smartphone,Smartphone 2,1900,1300,18,0,0,37700
+2025-06-30,Sharjah,P007,65,Smartphone,Smartphone 3,1950,1325,21,0,0,86125
+2025-06-30,Sharjah,P008,87,Smartphone,Smartphone 4,2000,1350,24,0,0,117450
+2025-06-30,Sharjah,P009,82,Monitor,Monitor 1,900,555,15,0,0,45510
+2025-06-30,Sharjah,P010,76,Monitor,Monitor 2,950,580,18,0,0,44080
+2025-06-30,Sharjah,P011,31,Monitor,Monitor 3,1000,605,21,0,0,18755
+2025-06-30,Sharjah,P012,4,Monitor,Monitor 4,1050,630,24,1,0,2520
+2025-06-30,Sharjah,P013,66,Headphones,Headphones 1,290,135,15,0,0,8910
+2025-06-30,Sharjah,P014,78,Headphones,Headphones 2,340,160,18,0,0,12480
+2025-06-30,Sharjah,P015,79,Headphones,Headphones 3,390,185,21,0,0,14615
+2025-06-30,Sharjah,P016,67,Headphones,Headphones 4,440,210,24,0,0,14070
+2025-06-30,Sharjah,P017,25,Keyboard,Keyboard 1,170,90,15,0,0,2250
+2025-06-30,Sharjah,P018,73,Keyboard,Keyboard 2,220,115,18,0,0,8395
+2025-06-30,Sharjah,P019,72,Keyboard,Keyboard 3,270,140,21,0,0,10080
+2025-06-30,Sharjah,P020,41,Keyboard,Keyboard 4,320,165,24,0,0,6765
+2025-06-30,Sharjah,P021,76,Tablet,Tablet 1,1150,725,15,0,0,55100
+2025-06-30,Sharjah,P022,70,Tablet,Tablet 2,1200,750,18,0,0,52500
+2025-06-30,Sharjah,P023,68,Tablet,Tablet 3,1250,775,21,0,0,52700
+2025-06-30,Sharjah,P024,82,Tablet,Tablet 4,1300,800,24,0,0,65600
+2025-07-31,Dubai,P001,18,Laptop,Laptop 1,3250,2225,15,0,0,40050
+2025-07-31,Dubai,P002,39,Laptop,Laptop 2,3300,2250,18,0,0,87750
+2025-07-31,Dubai,P003,70,Laptop,Laptop 3,3350,2275,21,0,0,159250
+2025-07-31,Dubai,P004,31,Laptop,Laptop 4,3400,2300,24,0,0,71300
+2025-07-31,Dubai,P005,57,Smartphone,Smartphone 1,1850,1275,15,0,0,72675
+2025-07-31,Dubai,P006,41,Smartphone,Smartphone 2,1900,1300,18,0,0,53300
+2025-07-31,Dubai,P007,85,Smartphone,Smartphone 3,1950,1325,21,0,0,112625
+2025-07-31,Dubai,P008,62,Smartphone,Smartphone 4,2000,1350,24,0,0,83700
+2025-07-31,Dubai,P009,87,Monitor,Monitor 1,900,555,15,0,0,48285
+2025-07-31,Dubai,P010,29,Monitor,Monitor 2,950,580,18,0,0,16820
+2025-07-31,Dubai,P011,25,Monitor,Monitor 3,1000,605,21,0,0,15125
+2025-07-31,Dubai,P012,76,Monitor,Monitor 4,1050,630,24,0,0,47880
+2025-07-31,Dubai,P013,61,Headphones,Headphones 1,290,135,15,0,0,8235
+2025-07-31,Dubai,P014,68,Headphones,Headphones 2,340,160,18,0,0,10880
+2025-07-31,Dubai,P015,58,Headphones,Headphones 3,390,185,21,0,0,10730
+2025-07-31,Dubai,P016,80,Headphones,Headphones 4,440,210,24,0,0,16800
+2025-07-31,Dubai,P017,26,Keyboard,Keyboard 1,170,90,15,0,0,2340
+2025-07-31,Dubai,P018,25,Keyboard,Keyboard 2,220,115,18,0,0,2875
+2025-07-31,Dubai,P019,87,Keyboard,Keyboard 3,270,140,21,0,0,12180
+2025-07-31,Dubai,P020,42,Keyboard,Keyboard 4,320,165,24,0,0,6930
+2025-07-31,Dubai,P021,62,Tablet,Tablet 1,1150,725,15,0,0,44950
+2025-07-31,Dubai,P022,70,Tablet,Tablet 2,1200,750,18,0,0,52500
+2025-07-31,Dubai,P023,76,Tablet,Tablet 3,1250,775,21,0,0,58900
+2025-07-31,Dubai,P024,40,Tablet,Tablet 4,1300,800,24,0,0,32000
+2025-07-31,Abu Dhabi,P001,75,Laptop,Laptop 1,3250,2225,15,0,0,166875
+2025-07-31,Abu Dhabi,P002,53,Laptop,Laptop 2,3300,2250,18,0,0,119250
+2025-07-31,Abu Dhabi,P003,75,Laptop,Laptop 3,3350,2275,21,0,0,170625
+2025-07-31,Abu Dhabi,P004,54,Laptop,Laptop 4,3400,2300,24,0,0,124200
+2025-07-31,Abu Dhabi,P005,60,Smartphone,Smartphone 1,1850,1275,15,0,0,76500
+2025-07-31,Abu Dhabi,P006,88,Smartphone,Smartphone 2,1900,1300,18,0,0,114400
+2025-07-31,Abu Dhabi,P007,12,Smartphone,Smartphone 3,1950,1325,21,1,0,15900
+2025-07-31,Abu Dhabi,P008,4,Smartphone,Smartphone 4,2000,1350,24,1,0,5400
+2025-07-31,Abu Dhabi,P009,16,Monitor,Monitor 1,900,555,15,0,0,8880
+2025-07-31,Abu Dhabi,P010,12,Monitor,Monitor 2,950,580,18,1,0,6960
+2025-07-31,Abu Dhabi,P011,89,Monitor,Monitor 3,1000,605,21,0,0,53845
+2025-07-31,Abu Dhabi,P012,61,Monitor,Monitor 4,1050,630,24,0,0,38430
+2025-07-31,Abu Dhabi,P013,8,Headphones,Headphones 1,290,135,15,1,0,1080
+2025-07-31,Abu Dhabi,P014,74,Headphones,Headphones 2,340,160,18,0,0,11840
+2025-07-31,Abu Dhabi,P015,62,Headphones,Headphones 3,390,185,21,0,0,11470
+2025-07-31,Abu Dhabi,P016,60,Headphones,Headphones 4,440,210,24,0,0,12600
+2025-07-31,Abu Dhabi,P017,57,Keyboard,Keyboard 1,170,90,15,0,0,5130
+2025-07-31,Abu Dhabi,P018,43,Keyboard,Keyboard 2,220,115,18,0,0,4945
+2025-07-31,Abu Dhabi,P019,57,Keyboard,Keyboard 3,270,140,21,0,0,7980
+2025-07-31,Abu Dhabi,P020,15,Keyboard,Keyboard 4,320,165,24,1,0,2475
+2025-07-31,Abu Dhabi,P021,81,Tablet,Tablet 1,1150,725,15,0,0,58725
+2025-07-31,Abu Dhabi,P022,0,Tablet,Tablet 2,1200,750,18,1,1,0
+2025-07-31,Abu Dhabi,P023,78,Tablet,Tablet 3,1250,775,21,0,0,60450
+2025-07-31,Abu Dhabi,P024,34,Tablet,Tablet 4,1300,800,24,0,0,27200
+2025-07-31,Sharjah,P001,58,Laptop,Laptop 1,3250,2225,15,0,0,129050
+2025-07-31,Sharjah,P002,45,Laptop,Laptop 2,3300,2250,18,0,0,101250
+2025-07-31,Sharjah,P003,56,Laptop,Laptop 3,3350,2275,21,0,0,127400
+2025-07-31,Sharjah,P004,46,Laptop,Laptop 4,3400,2300,24,0,0,105800
+2025-07-31,Sharjah,P005,73,Smartphone,Smartphone 1,1850,1275,15,0,0,93075
+2025-07-31,Sharjah,P006,21,Smartphone,Smartphone 2,1900,1300,18,0,0,27300
+2025-07-31,Sharjah,P007,64,Smartphone,Smartphone 3,1950,1325,21,0,0,84800
+2025-07-31,Sharjah,P008,8,Smartphone,Smartphone 4,2000,1350,24,1,0,10800
+2025-07-31,Sharjah,P009,44,Monitor,Monitor 1,900,555,15,0,0,24420
+2025-07-31,Sharjah,P010,51,Monitor,Monitor 2,950,580,18,0,0,29580
+2025-07-31,Sharjah,P011,46,Monitor,Monitor 3,1000,605,21,0,0,27830
+2025-07-31,Sharjah,P012,1,Monitor,Monitor 4,1050,630,24,1,0,630
+2025-07-31,Sharjah,P013,14,Headphones,Headphones 1,290,135,15,1,0,1890
+2025-07-31,Sharjah,P014,46,Headphones,Headphones 2,340,160,18,0,0,7360
+2025-07-31,Sharjah,P015,40,Headphones,Headphones 3,390,185,21,0,0,7400
+2025-07-31,Sharjah,P016,48,Headphones,Headphones 4,440,210,24,0,0,10080
+2025-07-31,Sharjah,P017,46,Keyboard,Keyboard 1,170,90,15,0,0,4140
+2025-07-31,Sharjah,P018,53,Keyboard,Keyboard 2,220,115,18,0,0,6095
+2025-07-31,Sharjah,P019,66,Keyboard,Keyboard 3,270,140,21,0,0,9240
+2025-07-31,Sharjah,P020,10,Keyboard,Keyboard 4,320,165,24,1,0,1650
+2025-07-31,Sharjah,P021,63,Tablet,Tablet 1,1150,725,15,0,0,45675
+2025-07-31,Sharjah,P022,55,Tablet,Tablet 2,1200,750,18,0,0,41250
+2025-07-31,Sharjah,P023,82,Tablet,Tablet 3,1250,775,21,0,0,63550
+2025-07-31,Sharjah,P024,79,Tablet,Tablet 4,1300,800,24,0,0,63200
+2025-08-31,Dubai,P001,67,Laptop,Laptop 1,3250,2225,15,0,0,149075
+2025-08-31,Dubai,P002,45,Laptop,Laptop 2,3300,2250,18,0,0,101250
+2025-08-31,Dubai,P003,63,Laptop,Laptop 3,3350,2275,21,0,0,143325
+2025-08-31,Dubai,P004,63,Laptop,Laptop 4,3400,2300,24,0,0,144900
+2025-08-31,Dubai,P005,48,Smartphone,Smartphone 1,1850,1275,15,0,0,61200
+2025-08-31,Dubai,P006,25,Smartphone,Smartphone 2,1900,1300,18,0,0,32500
+2025-08-31,Dubai,P007,58,Smartphone,Smartphone 3,1950,1325,21,0,0,76850
+2025-08-31,Dubai,P008,46,Smartphone,Smartphone 4,2000,1350,24,0,0,62100
+2025-08-31,Dubai,P009,71,Monitor,Monitor 1,900,555,15,0,0,39405
+2025-08-31,Dubai,P010,36,Monitor,Monitor 2,950,580,18,0,0,20880
+2025-08-31,Dubai,P011,86,Monitor,Monitor 3,1000,605,21,0,0,52030
+2025-08-31,Dubai,P012,31,Monitor,Monitor 4,1050,630,24,0,0,19530
+2025-08-31,Dubai,P013,71,Headphones,Headphones 1,290,135,15,0,0,9585
+2025-08-31,Dubai,P014,72,Headphones,Headphones 2,340,160,18,0,0,11520
+2025-08-31,Dubai,P015,29,Headphones,Headphones 3,390,185,21,0,0,5365
+2025-08-31,Dubai,P016,22,Headphones,Headphones 4,440,210,24,1,0,4620
+2025-08-31,Dubai,P017,1,Keyboard,Keyboard 1,170,90,15,1,0,90
+2025-08-31,Dubai,P018,26,Keyboard,Keyboard 2,220,115,18,0,0,2990
+2025-08-31,Dubai,P019,7,Keyboard,Keyboard 3,270,140,21,1,0,980
+2025-08-31,Dubai,P020,80,Keyboard,Keyboard 4,320,165,24,0,0,13200
+2025-08-31,Dubai,P021,58,Tablet,Tablet 1,1150,725,15,0,0,42050
+2025-08-31,Dubai,P022,11,Tablet,Tablet 2,1200,750,18,1,0,8250
+2025-08-31,Dubai,P023,82,Tablet,Tablet 3,1250,775,21,0,0,63550
+2025-08-31,Dubai,P024,19,Tablet,Tablet 4,1300,800,24,1,0,15200
+2025-08-31,Abu Dhabi,P001,38,Laptop,Laptop 1,3250,2225,15,0,0,84550
+2025-08-31,Abu Dhabi,P002,89,Laptop,Laptop 2,3300,2250,18,0,0,200250
+2025-08-31,Abu Dhabi,P003,64,Laptop,Laptop 3,3350,2275,21,0,0,145600
+2025-08-31,Abu Dhabi,P004,39,Laptop,Laptop 4,3400,2300,24,0,0,89700
+2025-08-31,Abu Dhabi,P005,84,Smartphone,Smartphone 1,1850,1275,15,0,0,107100
+2025-08-31,Abu Dhabi,P006,87,Smartphone,Smartphone 2,1900,1300,18,0,0,113100
+2025-08-31,Abu Dhabi,P007,15,Smartphone,Smartphone 3,1950,1325,21,1,0,19875
+2025-08-31,Abu Dhabi,P008,55,Smartphone,Smartphone 4,2000,1350,24,0,0,74250
+2025-08-31,Abu Dhabi,P009,54,Monitor,Monitor 1,900,555,15,0,0,29970
+2025-08-31,Abu Dhabi,P010,11,Monitor,Monitor 2,950,580,18,1,0,6380
+2025-08-31,Abu Dhabi,P011,57,Monitor,Monitor 3,1000,605,21,0,0,34485
+2025-08-31,Abu Dhabi,P012,21,Monitor,Monitor 4,1050,630,24,1,0,13230
+2025-08-31,Abu Dhabi,P013,33,Headphones,Headphones 1,290,135,15,0,0,4455
+2025-08-31,Abu Dhabi,P014,2,Headphones,Headphones 2,340,160,18,1,0,320
+2025-08-31,Abu Dhabi,P015,69,Headphones,Headphones 3,390,185,21,0,0,12765
+2025-08-31,Abu Dhabi,P016,13,Headphones,Headphones 4,440,210,24,1,0,2730
+2025-08-31,Abu Dhabi,P017,34,Keyboard,Keyboard 1,170,90,15,0,0,3060
+2025-08-31,Abu Dhabi,P018,25,Keyboard,Keyboard 2,220,115,18,0,0,2875
+2025-08-31,Abu Dhabi,P019,61,Keyboard,Keyboard 3,270,140,21,0,0,8540
+2025-08-31,Abu Dhabi,P020,49,Keyboard,Keyboard 4,320,165,24,0,0,8085
+2025-08-31,Abu Dhabi,P021,82,Tablet,Tablet 1,1150,725,15,0,0,59450
+2025-08-31,Abu Dhabi,P022,70,Tablet,Tablet 2,1200,750,18,0,0,52500
+2025-08-31,Abu Dhabi,P023,52,Tablet,Tablet 3,1250,775,21,0,0,40300
+2025-08-31,Abu Dhabi,P024,9,Tablet,Tablet 4,1300,800,24,1,0,7200
+2025-08-31,Sharjah,P001,43,Laptop,Laptop 1,3250,2225,15,0,0,95675
+2025-08-31,Sharjah,P002,88,Laptop,Laptop 2,3300,2250,18,0,0,198000
+2025-08-31,Sharjah,P003,87,Laptop,Laptop 3,3350,2275,21,0,0,197925
+2025-08-31,Sharjah,P004,17,Laptop,Laptop 4,3400,2300,24,1,0,39100
+2025-08-31,Sharjah,P005,51,Smartphone,Smartphone 1,1850,1275,15,0,0,65025
+2025-08-31,Sharjah,P006,63,Smartphone,Smartphone 2,1900,1300,18,0,0,81900
+2025-08-31,Sharjah,P007,86,Smartphone,Smartphone 3,1950,1325,21,0,0,113950
+2025-08-31,Sharjah,P008,39,Smartphone,Smartphone 4,2000,1350,24,0,0,52650
+2025-08-31,Sharjah,P009,88,Monitor,Monitor 1,900,555,15,0,0,48840
+2025-08-31,Sharjah,P010,72,Monitor,Monitor 2,950,580,18,0,0,41760
+2025-08-31,Sharjah,P011,78,Monitor,Monitor 3,1000,605,21,0,0,47190
+2025-08-31,Sharjah,P012,47,Monitor,Monitor 4,1050,630,24,0,0,29610
+2025-08-31,Sharjah,P013,64,Headphones,Headphones 1,290,135,15,0,0,8640
+2025-08-31,Sharjah,P014,15,Headphones,Headphones 2,340,160,18,1,0,2400
+2025-08-31,Sharjah,P015,74,Headphones,Headphones 3,390,185,21,0,0,13690
+2025-08-31,Sharjah,P016,11,Headphones,Headphones 4,440,210,24,1,0,2310
+2025-08-31,Sharjah,P017,45,Keyboard,Keyboard 1,170,90,15,0,0,4050
+2025-08-31,Sharjah,P018,38,Keyboard,Keyboard 2,220,115,18,0,0,4370
+2025-08-31,Sharjah,P019,46,Keyboard,Keyboard 3,270,140,21,0,0,6440
+2025-08-31,Sharjah,P020,60,Keyboard,Keyboard 4,320,165,24,0,0,9900
+2025-08-31,Sharjah,P021,45,Tablet,Tablet 1,1150,725,15,0,0,32625
+2025-08-31,Sharjah,P022,75,Tablet,Tablet 2,1200,750,18,0,0,56250
+2025-08-31,Sharjah,P023,30,Tablet,Tablet 3,1250,775,21,0,0,23250
+2025-08-31,Sharjah,P024,46,Tablet,Tablet 4,1300,800,24,0,0,36800
+2025-09-30,Dubai,P001,11,Laptop,Laptop 1,3250,2225,15,1,0,24475
+2025-09-30,Dubai,P002,9,Laptop,Laptop 2,3300,2250,18,1,0,20250
+2025-09-30,Dubai,P003,66,Laptop,Laptop 3,3350,2275,21,0,0,150150
+2025-09-30,Dubai,P004,74,Laptop,Laptop 4,3400,2300,24,0,0,170200
+2025-09-30,Dubai,P005,33,Smartphone,Smartphone 1,1850,1275,15,0,0,42075
+2025-09-30,Dubai,P006,55,Smartphone,Smartphone 2,1900,1300,18,0,0,71500
+2025-09-30,Dubai,P007,16,Smartphone,Smartphone 3,1950,1325,21,1,0,21200
+2025-09-30,Dubai,P008,39,Smartphone,Smartphone 4,2000,1350,24,0,0,52650
+2025-09-30,Dubai,P009,67,Monitor,Monitor 1,900,555,15,0,0,37185
+2025-09-30,Dubai,P010,13,Monitor,Monitor 2,950,580,18,1,0,7540
+2025-09-30,Dubai,P011,56,Monitor,Monitor 3,1000,605,21,0,0,33880
+2025-09-30,Dubai,P012,48,Monitor,Monitor 4,1050,630,24,0,0,30240
+2025-09-30,Dubai,P013,38,Headphones,Headphones 1,290,135,15,0,0,5130
+2025-09-30,Dubai,P014,67,Headphones,Headphones 2,340,160,18,0,0,10720
+2025-09-30,Dubai,P015,0,Headphones,Headphones 3,390,185,21,1,1,0
+2025-09-30,Dubai,P016,9,Headphones,Headphones 4,440,210,24,1,0,1890
+2025-09-30,Dubai,P017,72,Keyboard,Keyboard 1,170,90,15,0,0,6480
+2025-09-30,Dubai,P018,78,Keyboard,Keyboard 2,220,115,18,0,0,8970
+2025-09-30,Dubai,P019,65,Keyboard,Keyboard 3,270,140,21,0,0,9100
+2025-09-30,Dubai,P020,70,Keyboard,Keyboard 4,320,165,24,0,0,11550
+2025-09-30,Dubai,P021,30,Tablet,Tablet 1,1150,725,15,0,0,21750
+2025-09-30,Dubai,P022,17,Tablet,Tablet 2,1200,750,18,1,0,12750
+2025-09-30,Dubai,P023,60,Tablet,Tablet 3,1250,775,21,0,0,46500
+2025-09-30,Dubai,P024,18,Tablet,Tablet 4,1300,800,24,1,0,14400
+2025-09-30,Abu Dhabi,P001,43,Laptop,Laptop 1,3250,2225,15,0,0,95675
+2025-09-30,Abu Dhabi,P002,5,Laptop,Laptop 2,3300,2250,18,1,0,11250
+2025-09-30,Abu Dhabi,P003,36,Laptop,Laptop 3,3350,2275,21,0,0,81900
+2025-09-30,Abu Dhabi,P004,64,Laptop,Laptop 4,3400,2300,24,0,0,147200
+2025-09-30,Abu Dhabi,P005,18,Smartphone,Smartphone 1,1850,1275,15,0,0,22950
+2025-09-30,Abu Dhabi,P006,54,Smartphone,Smartphone 2,1900,1300,18,0,0,70200
+2025-09-30,Abu Dhabi,P007,66,Smartphone,Smartphone 3,1950,1325,21,0,0,87450
+2025-09-30,Abu Dhabi,P008,12,Smartphone,Smartphone 4,2000,1350,24,1,0,16200
+2025-09-30,Abu Dhabi,P009,34,Monitor,Monitor 1,900,555,15,0,0,18870
+2025-09-30,Abu Dhabi,P010,17,Monitor,Monitor 2,950,580,18,1,0,9860
+2025-09-30,Abu Dhabi,P011,32,Monitor,Monitor 3,1000,605,21,0,0,19360
+2025-09-30,Abu Dhabi,P012,34,Monitor,Monitor 4,1050,630,24,0,0,21420
+2025-09-30,Abu Dhabi,P013,4,Headphones,Headphones 1,290,135,15,1,0,540
+2025-09-30,Abu Dhabi,P014,5,Headphones,Headphones 2,340,160,18,1,0,800
+2025-09-30,Abu Dhabi,P015,21,Headphones,Headphones 3,390,185,21,1,0,3885
+2025-09-30,Abu Dhabi,P016,20,Headphones,Headphones 4,440,210,24,1,0,4200
+2025-09-30,Abu Dhabi,P017,2,Keyboard,Keyboard 1,170,90,15,1,0,180
+2025-09-30,Abu Dhabi,P018,16,Keyboard,Keyboard 2,220,115,18,1,0,1840
+2025-09-30,Abu Dhabi,P019,64,Keyboard,Keyboard 3,270,140,21,0,0,8960
+2025-09-30,Abu Dhabi,P020,9,Keyboard,Keyboard 4,320,165,24,1,0,1485
+2025-09-30,Abu Dhabi,P021,2,Tablet,Tablet 1,1150,725,15,1,0,1450
+2025-09-30,Abu Dhabi,P022,16,Tablet,Tablet 2,1200,750,18,1,0,12000
+2025-09-30,Abu Dhabi,P023,31,Tablet,Tablet 3,1250,775,21,0,0,24025
+2025-09-30,Abu Dhabi,P024,9,Tablet,Tablet 4,1300,800,24,1,0,7200
+2025-09-30,Sharjah,P001,11,Laptop,Laptop 1,3250,2225,15,1,0,24475
+2025-09-30,Sharjah,P002,3,Laptop,Laptop 2,3300,2250,18,1,0,6750
+2025-09-30,Sharjah,P003,86,Laptop,Laptop 3,3350,2275,21,0,0,195650
+2025-09-30,Sharjah,P004,57,Laptop,Laptop 4,3400,2300,24,0,0,131100
+2025-09-30,Sharjah,P005,16,Smartphone,Smartphone 1,1850,1275,15,0,0,20400
+2025-09-30,Sharjah,P006,40,Smartphone,Smartphone 2,1900,1300,18,0,0,52000
+2025-09-30,Sharjah,P007,76,Smartphone,Smartphone 3,1950,1325,21,0,0,100700
+2025-09-30,Sharjah,P008,56,Smartphone,Smartphone 4,2000,1350,24,0,0,75600
+2025-09-30,Sharjah,P009,44,Monitor,Monitor 1,900,555,15,0,0,24420
+2025-09-30,Sharjah,P010,41,Monitor,Monitor 2,950,580,18,0,0,23780
+2025-09-30,Sharjah,P011,84,Monitor,Monitor 3,1000,605,21,0,0,50820
+2025-09-30,Sharjah,P012,26,Monitor,Monitor 4,1050,630,24,0,0,16380
+2025-09-30,Sharjah,P013,31,Headphones,Headphones 1,290,135,15,0,0,4185
+2025-09-30,Sharjah,P014,82,Headphones,Headphones 2,340,160,18,0,0,13120
+2025-09-30,Sharjah,P015,54,Headphones,Headphones 3,390,185,21,0,0,9990
+2025-09-30,Sharjah,P016,65,Headphones,Headphones 4,440,210,24,0,0,13650
+2025-09-30,Sharjah,P017,41,Keyboard,Keyboard 1,170,90,15,0,0,3690
+2025-09-30,Sharjah,P018,19,Keyboard,Keyboard 2,220,115,18,0,0,2185
+2025-09-30,Sharjah,P019,23,Keyboard,Keyboard 3,270,140,21,0,0,3220
+2025-09-30,Sharjah,P020,55,Keyboard,Keyboard 4,320,165,24,0,0,9075
+2025-09-30,Sharjah,P021,80,Tablet,Tablet 1,1150,725,15,0,0,58000
+2025-09-30,Sharjah,P022,57,Tablet,Tablet 2,1200,750,18,0,0,42750
+2025-09-30,Sharjah,P023,89,Tablet,Tablet 3,1250,775,21,0,0,68975
+2025-09-30,Sharjah,P024,46,Tablet,Tablet 4,1300,800,24,0,0,36800
+2025-10-31,Dubai,P001,31,Laptop,Laptop 1,3250,2225,15,0,0,68975
+2025-10-31,Dubai,P002,76,Laptop,Laptop 2,3300,2250,18,0,0,171000
+2025-10-31,Dubai,P003,57,Laptop,Laptop 3,3350,2275,21,0,0,129675
+2025-10-31,Dubai,P004,54,Laptop,Laptop 4,3400,2300,24,0,0,124200
+2025-10-31,Dubai,P005,29,Smartphone,Smartphone 1,1850,1275,15,0,0,36975
+2025-10-31,Dubai,P006,46,Smartphone,Smartphone 2,1900,1300,18,0,0,59800
+2025-10-31,Dubai,P007,76,Smartphone,Smartphone 3,1950,1325,21,0,0,100700
+2025-10-31,Dubai,P008,24,Smartphone,Smartphone 4,2000,1350,24,1,0,32400
+2025-10-31,Dubai,P009,10,Monitor,Monitor 1,900,555,15,1,0,5550
+2025-10-31,Dubai,P010,0,Monitor,Monitor 2,950,580,18,1,1,0
+2025-10-31,Dubai,P011,12,Monitor,Monitor 3,1000,605,21,1,0,7260
+2025-10-31,Dubai,P012,56,Monitor,Monitor 4,1050,630,24,0,0,35280
+2025-10-31,Dubai,P013,35,Headphones,Headphones 1,290,135,15,0,0,4725
+2025-10-31,Dubai,P014,72,Headphones,Headphones 2,340,160,18,0,0,11520
+2025-10-31,Dubai,P015,74,Headphones,Headphones 3,390,185,21,0,0,13690
+2025-10-31,Dubai,P016,39,Headphones,Headphones 4,440,210,24,0,0,8190
+2025-10-31,Dubai,P017,45,Keyboard,Keyboard 1,170,90,15,0,0,4050
+2025-10-31,Dubai,P018,24,Keyboard,Keyboard 2,220,115,18,0,0,2760
+2025-10-31,Dubai,P019,44,Keyboard,Keyboard 3,270,140,21,0,0,6160
+2025-10-31,Dubai,P020,80,Keyboard,Keyboard 4,320,165,24,0,0,13200
+2025-10-31,Dubai,P021,56,Tablet,Tablet 1,1150,725,15,0,0,40600
+2025-10-31,Dubai,P022,48,Tablet,Tablet 2,1200,750,18,0,0,36000
+2025-10-31,Dubai,P023,79,Tablet,Tablet 3,1250,775,21,0,0,61225
+2025-10-31,Dubai,P024,81,Tablet,Tablet 4,1300,800,24,0,0,64800
+2025-10-31,Abu Dhabi,P001,77,Laptop,Laptop 1,3250,2225,15,0,0,171325
+2025-10-31,Abu Dhabi,P002,21,Laptop,Laptop 2,3300,2250,18,0,0,47250
+2025-10-31,Abu Dhabi,P003,73,Laptop,Laptop 3,3350,2275,21,0,0,166075
+2025-10-31,Abu Dhabi,P004,48,Laptop,Laptop 4,3400,2300,24,0,0,110400
+2025-10-31,Abu Dhabi,P005,20,Smartphone,Smartphone 1,1850,1275,15,0,0,25500
+2025-10-31,Abu Dhabi,P006,6,Smartphone,Smartphone 2,1900,1300,18,1,0,7800
+2025-10-31,Abu Dhabi,P007,40,Smartphone,Smartphone 3,1950,1325,21,0,0,53000
+2025-10-31,Abu Dhabi,P008,2,Smartphone,Smartphone 4,2000,1350,24,1,0,2700
+2025-10-31,Abu Dhabi,P009,48,Monitor,Monitor 1,900,555,15,0,0,26640
+2025-10-31,Abu Dhabi,P010,38,Monitor,Monitor 2,950,580,18,0,0,22040
+2025-10-31,Abu Dhabi,P011,47,Monitor,Monitor 3,1000,605,21,0,0,28435
+2025-10-31,Abu Dhabi,P012,6,Monitor,Monitor 4,1050,630,24,1,0,3780
+2025-10-31,Abu Dhabi,P013,58,Headphones,Headphones 1,290,135,15,0,0,7830
+2025-10-31,Abu Dhabi,P014,41,Headphones,Headphones 2,340,160,18,0,0,6560
+2025-10-31,Abu Dhabi,P015,29,Headphones,Headphones 3,390,185,21,0,0,5365
+2025-10-31,Abu Dhabi,P016,83,Headphones,Headphones 4,440,210,24,0,0,17430
+2025-10-31,Abu Dhabi,P017,54,Keyboard,Keyboard 1,170,90,15,0,0,4860
+2025-10-31,Abu Dhabi,P018,88,Keyboard,Keyboard 2,220,115,18,0,0,10120
+2025-10-31,Abu Dhabi,P019,15,Keyboard,Keyboard 3,270,140,21,1,0,2100
+2025-10-31,Abu Dhabi,P020,18,Keyboard,Keyboard 4,320,165,24,1,0,2970
+2025-10-31,Abu Dhabi,P021,50,Tablet,Tablet 1,1150,725,15,0,0,36250
+2025-10-31,Abu Dhabi,P022,44,Tablet,Tablet 2,1200,750,18,0,0,33000
+2025-10-31,Abu Dhabi,P023,56,Tablet,Tablet 3,1250,775,21,0,0,43400
+2025-10-31,Abu Dhabi,P024,82,Tablet,Tablet 4,1300,800,24,0,0,65600
+2025-10-31,Sharjah,P001,16,Laptop,Laptop 1,3250,2225,15,0,0,35600
+2025-10-31,Sharjah,P002,27,Laptop,Laptop 2,3300,2250,18,0,0,60750
+2025-10-31,Sharjah,P003,2,Laptop,Laptop 3,3350,2275,21,1,0,4550
+2025-10-31,Sharjah,P004,65,Laptop,Laptop 4,3400,2300,24,0,0,149500
+2025-10-31,Sharjah,P005,40,Smartphone,Smartphone 1,1850,1275,15,0,0,51000
+2025-10-31,Sharjah,P006,63,Smartphone,Smartphone 2,1900,1300,18,0,0,81900
+2025-10-31,Sharjah,P007,12,Smartphone,Smartphone 3,1950,1325,21,1,0,15900
+2025-10-31,Sharjah,P008,86,Smartphone,Smartphone 4,2000,1350,24,0,0,116100
+2025-10-31,Sharjah,P009,3,Monitor,Monitor 1,900,555,15,1,0,1665
+2025-10-31,Sharjah,P010,35,Monitor,Monitor 2,950,580,18,0,0,20300
+2025-10-31,Sharjah,P011,24,Monitor,Monitor 3,1000,605,21,0,0,14520
+2025-10-31,Sharjah,P012,33,Monitor,Monitor 4,1050,630,24,0,0,20790
+2025-10-31,Sharjah,P013,27,Headphones,Headphones 1,290,135,15,0,0,3645
+2025-10-31,Sharjah,P014,55,Headphones,Headphones 2,340,160,18,0,0,8800
+2025-10-31,Sharjah,P015,33,Headphones,Headphones 3,390,185,21,0,0,6105
+2025-10-31,Sharjah,P016,1,Headphones,Headphones 4,440,210,24,1,0,210
+2025-10-31,Sharjah,P017,44,Keyboard,Keyboard 1,170,90,15,0,0,3960
+2025-10-31,Sharjah,P018,33,Keyboard,Keyboard 2,220,115,18,0,0,3795
+2025-10-31,Sharjah,P019,19,Keyboard,Keyboard 3,270,140,21,1,0,2660
+2025-10-31,Sharjah,P020,36,Keyboard,Keyboard 4,320,165,24,0,0,5940
+2025-10-31,Sharjah,P021,21,Tablet,Tablet 1,1150,725,15,0,0,15225
+2025-10-31,Sharjah,P022,89,Tablet,Tablet 2,1200,750,18,0,0,66750
+2025-10-31,Sharjah,P023,88,Tablet,Tablet 3,1250,775,21,0,0,68200
+2025-10-31,Sharjah,P024,14,Tablet,Tablet 4,1300,800,24,1,0,11200
+2025-11-30,Dubai,P001,25,Laptop,Laptop 1,3250,2225,15,0,0,55625
+2025-11-30,Dubai,P002,9,Laptop,Laptop 2,3300,2250,18,1,0,20250
+2025-11-30,Dubai,P003,55,Laptop,Laptop 3,3350,2275,21,0,0,125125
+2025-11-30,Dubai,P004,85,Laptop,Laptop 4,3400,2300,24,0,0,195500
+2025-11-30,Dubai,P005,65,Smartphone,Smartphone 1,1850,1275,15,0,0,82875
+2025-11-30,Dubai,P006,89,Smartphone,Smartphone 2,1900,1300,18,0,0,115700
+2025-11-30,Dubai,P007,37,Smartphone,Smartphone 3,1950,1325,21,0,0,49025
+2025-11-30,Dubai,P008,27,Smartphone,Smartphone 4,2000,1350,24,0,0,36450
+2025-11-30,Dubai,P009,8,Monitor,Monitor 1,900,555,15,1,0,4440
+2025-11-30,Dubai,P010,4,Monitor,Monitor 2,950,580,18,1,0,2320
+2025-11-30,Dubai,P011,77,Monitor,Monitor 3,1000,605,21,0,0,46585
+2025-11-30,Dubai,P012,62,Monitor,Monitor 4,1050,630,24,0,0,39060
+2025-11-30,Dubai,P013,42,Headphones,Headphones 1,290,135,15,0,0,5670
+2025-11-30,Dubai,P014,86,Headphones,Headphones 2,340,160,18,0,0,13760
+2025-11-30,Dubai,P015,3,Headphones,Headphones 3,390,185,21,1,0,555
+2025-11-30,Dubai,P016,78,Headphones,Headphones 4,440,210,24,0,0,16380
+2025-11-30,Dubai,P017,65,Keyboard,Keyboard 1,170,90,15,0,0,5850
+2025-11-30,Dubai,P018,66,Keyboard,Keyboard 2,220,115,18,0,0,7590
+2025-11-30,Dubai,P019,39,Keyboard,Keyboard 3,270,140,21,0,0,5460
+2025-11-30,Dubai,P020,36,Keyboard,Keyboard 4,320,165,24,0,0,5940
+2025-11-30,Dubai,P021,60,Tablet,Tablet 1,1150,725,15,0,0,43500
+2025-11-30,Dubai,P022,24,Tablet,Tablet 2,1200,750,18,0,0,18000
+2025-11-30,Dubai,P023,31,Tablet,Tablet 3,1250,775,21,0,0,24025
+2025-11-30,Dubai,P024,77,Tablet,Tablet 4,1300,800,24,0,0,61600
+2025-11-30,Abu Dhabi,P001,35,Laptop,Laptop 1,3250,2225,15,0,0,77875
+2025-11-30,Abu Dhabi,P002,53,Laptop,Laptop 2,3300,2250,18,0,0,119250
+2025-11-30,Abu Dhabi,P003,23,Laptop,Laptop 3,3350,2275,21,0,0,52325
+2025-11-30,Abu Dhabi,P004,45,Laptop,Laptop 4,3400,2300,24,0,0,103500
+2025-11-30,Abu Dhabi,P005,39,Smartphone,Smartphone 1,1850,1275,15,0,0,49725
+2025-11-30,Abu Dhabi,P006,44,Smartphone,Smartphone 2,1900,1300,18,0,0,57200
+2025-11-30,Abu Dhabi,P007,53,Smartphone,Smartphone 3,1950,1325,21,0,0,70225
+2025-11-30,Abu Dhabi,P008,25,Smartphone,Smartphone 4,2000,1350,24,0,0,33750
+2025-11-30,Abu Dhabi,P009,32,Monitor,Monitor 1,900,555,15,0,0,17760
+2025-11-30,Abu Dhabi,P010,88,Monitor,Monitor 2,950,580,18,0,0,51040
+2025-11-30,Abu Dhabi,P011,59,Monitor,Monitor 3,1000,605,21,0,0,35695
+2025-11-30,Abu Dhabi,P012,85,Monitor,Monitor 4,1050,630,24,0,0,53550
+2025-11-30,Abu Dhabi,P013,47,Headphones,Headphones 1,290,135,15,0,0,6345
+2025-11-30,Abu Dhabi,P014,19,Headphones,Headphones 2,340,160,18,0,0,3040
+2025-11-30,Abu Dhabi,P015,77,Headphones,Headphones 3,390,185,21,0,0,14245
+2025-11-30,Abu Dhabi,P016,87,Headphones,Headphones 4,440,210,24,0,0,18270
+2025-11-30,Abu Dhabi,P017,83,Keyboard,Keyboard 1,170,90,15,0,0,7470
+2025-11-30,Abu Dhabi,P018,8,Keyboard,Keyboard 2,220,115,18,1,0,920
+2025-11-30,Abu Dhabi,P019,38,Keyboard,Keyboard 3,270,140,21,0,0,5320
+2025-11-30,Abu Dhabi,P020,13,Keyboard,Keyboard 4,320,165,24,1,0,2145
+2025-11-30,Abu Dhabi,P021,48,Tablet,Tablet 1,1150,725,15,0,0,34800
+2025-11-30,Abu Dhabi,P022,89,Tablet,Tablet 2,1200,750,18,0,0,66750
+2025-11-30,Abu Dhabi,P023,10,Tablet,Tablet 3,1250,775,21,1,0,7750
+2025-11-30,Abu Dhabi,P024,14,Tablet,Tablet 4,1300,800,24,1,0,11200
+2025-11-30,Sharjah,P001,84,Laptop,Laptop 1,3250,2225,15,0,0,186900
+2025-11-30,Sharjah,P002,89,Laptop,Laptop 2,3300,2250,18,0,0,200250
+2025-11-30,Sharjah,P003,9,Laptop,Laptop 3,3350,2275,21,1,0,20475
+2025-11-30,Sharjah,P004,36,Laptop,Laptop 4,3400,2300,24,0,0,82800
+2025-11-30,Sharjah,P005,75,Smartphone,Smartphone 1,1850,1275,15,0,0,95625
+2025-11-30,Sharjah,P006,41,Smartphone,Smartphone 2,1900,1300,18,0,0,53300
+2025-11-30,Sharjah,P007,46,Smartphone,Smartphone 3,1950,1325,21,0,0,60950
+2025-11-30,Sharjah,P008,65,Smartphone,Smartphone 4,2000,1350,24,0,0,87750
+2025-11-30,Sharjah,P009,71,Monitor,Monitor 1,900,555,15,0,0,39405
+2025-11-30,Sharjah,P010,86,Monitor,Monitor 2,950,580,18,0,0,49880
+2025-11-30,Sharjah,P011,51,Monitor,Monitor 3,1000,605,21,0,0,30855
+2025-11-30,Sharjah,P012,70,Monitor,Monitor 4,1050,630,24,0,0,44100
+2025-11-30,Sharjah,P013,54,Headphones,Headphones 1,290,135,15,0,0,7290
+2025-11-30,Sharjah,P014,26,Headphones,Headphones 2,340,160,18,0,0,4160
+2025-11-30,Sharjah,P015,80,Headphones,Headphones 3,390,185,21,0,0,14800
+2025-11-30,Sharjah,P016,44,Headphones,Headphones 4,440,210,24,0,0,9240
+2025-11-30,Sharjah,P017,39,Keyboard,Keyboard 1,170,90,15,0,0,3510
+2025-11-30,Sharjah,P018,48,Keyboard,Keyboard 2,220,115,18,0,0,5520
+2025-11-30,Sharjah,P019,10,Keyboard,Keyboard 3,270,140,21,1,0,1400
+2025-11-30,Sharjah,P020,15,Keyboard,Keyboard 4,320,165,24,1,0,2475
+2025-11-30,Sharjah,P021,40,Tablet,Tablet 1,1150,725,15,0,0,29000
+2025-11-30,Sharjah,P022,64,Tablet,Tablet 2,1200,750,18,0,0,48000
+2025-11-30,Sharjah,P023,0,Tablet,Tablet 3,1250,775,21,1,1,0
+2025-11-30,Sharjah,P024,82,Tablet,Tablet 4,1300,800,24,0,0,65600
+2025-12-31,Dubai,P001,31,Laptop,Laptop 1,3250,2225,15,0,0,68975
+2025-12-31,Dubai,P002,20,Laptop,Laptop 2,3300,2250,18,0,0,45000
+2025-12-31,Dubai,P003,8,Laptop,Laptop 3,3350,2275,21,1,0,18200
+2025-12-31,Dubai,P004,3,Laptop,Laptop 4,3400,2300,24,1,0,6900
+2025-12-31,Dubai,P005,60,Smartphone,Smartphone 1,1850,1275,15,0,0,76500
+2025-12-31,Dubai,P006,19,Smartphone,Smartphone 2,1900,1300,18,0,0,24700
+2025-12-31,Dubai,P007,77,Smartphone,Smartphone 3,1950,1325,21,0,0,102025
+2025-12-31,Dubai,P008,17,Smartphone,Smartphone 4,2000,1350,24,1,0,22950
+2025-12-31,Dubai,P009,81,Monitor,Monitor 1,900,555,15,0,0,44955
+2025-12-31,Dubai,P010,26,Monitor,Monitor 2,950,580,18,0,0,15080
+2025-12-31,Dubai,P011,5,Monitor,Monitor 3,1000,605,21,1,0,3025
+2025-12-31,Dubai,P012,83,Monitor,Monitor 4,1050,630,24,0,0,52290
+2025-12-31,Dubai,P013,12,Headphones,Headphones 1,290,135,15,1,0,1620
+2025-12-31,Dubai,P014,40,Headphones,Headphones 2,340,160,18,0,0,6400
+2025-12-31,Dubai,P015,70,Headphones,Headphones 3,390,185,21,0,0,12950
+2025-12-31,Dubai,P016,30,Headphones,Headphones 4,440,210,24,0,0,6300
+2025-12-31,Dubai,P017,54,Keyboard,Keyboard 1,170,90,15,0,0,4860
+2025-12-31,Dubai,P018,34,Keyboard,Keyboard 2,220,115,18,0,0,3910
+2025-12-31,Dubai,P019,73,Keyboard,Keyboard 3,270,140,21,0,0,10220
+2025-12-31,Dubai,P020,64,Keyboard,Keyboard 4,320,165,24,0,0,10560
+2025-12-31,Dubai,P021,33,Tablet,Tablet 1,1150,725,15,0,0,23925
+2025-12-31,Dubai,P022,70,Tablet,Tablet 2,1200,750,18,0,0,52500
+2025-12-31,Dubai,P023,45,Tablet,Tablet 3,1250,775,21,0,0,34875
+2025-12-31,Dubai,P024,69,Tablet,Tablet 4,1300,800,24,0,0,55200
+2025-12-31,Abu Dhabi,P001,2,Laptop,Laptop 1,3250,2225,15,1,0,4450
+2025-12-31,Abu Dhabi,P002,32,Laptop,Laptop 2,3300,2250,18,0,0,72000
+2025-12-31,Abu Dhabi,P003,55,Laptop,Laptop 3,3350,2275,21,0,0,125125
+2025-12-31,Abu Dhabi,P004,30,Laptop,Laptop 4,3400,2300,24,0,0,69000
+2025-12-31,Abu Dhabi,P005,11,Smartphone,Smartphone 1,1850,1275,15,1,0,14025
+2025-12-31,Abu Dhabi,P006,74,Smartphone,Smartphone 2,1900,1300,18,0,0,96200
+2025-12-31,Abu Dhabi,P007,18,Smartphone,Smartphone 3,1950,1325,21,1,0,23850
+2025-12-31,Abu Dhabi,P008,16,Smartphone,Smartphone 4,2000,1350,24,1,0,21600
+2025-12-31,Abu Dhabi,P009,70,Monitor,Monitor 1,900,555,15,0,0,38850
+2025-12-31,Abu Dhabi,P010,31,Monitor,Monitor 2,950,580,18,0,0,17980
+2025-12-31,Abu Dhabi,P011,69,Monitor,Monitor 3,1000,605,21,0,0,41745
+2025-12-31,Abu Dhabi,P012,85,Monitor,Monitor 4,1050,630,24,0,0,53550
+2025-12-31,Abu Dhabi,P013,55,Headphones,Headphones 1,290,135,15,0,0,7425
+2025-12-31,Abu Dhabi,P014,52,Headphones,Headphones 2,340,160,18,0,0,8320
+2025-12-31,Abu Dhabi,P015,85,Headphones,Headphones 3,390,185,21,0,0,15725
+2025-12-31,Abu Dhabi,P016,20,Headphones,Headphones 4,440,210,24,1,0,4200
+2025-12-31,Abu Dhabi,P017,2,Keyboard,Keyboard 1,170,90,15,1,0,180
+2025-12-31,Abu Dhabi,P018,36,Keyboard,Keyboard 2,220,115,18,0,0,4140
+2025-12-31,Abu Dhabi,P019,38,Keyboard,Keyboard 3,270,140,21,0,0,5320
+2025-12-31,Abu Dhabi,P020,3,Keyboard,Keyboard 4,320,165,24,1,0,495
+2025-12-31,Abu Dhabi,P021,4,Tablet,Tablet 1,1150,725,15,1,0,2900
+2025-12-31,Abu Dhabi,P022,79,Tablet,Tablet 2,1200,750,18,0,0,59250
+2025-12-31,Abu Dhabi,P023,22,Tablet,Tablet 3,1250,775,21,0,0,17050
+2025-12-31,Abu Dhabi,P024,2,Tablet,Tablet 4,1300,800,24,1,0,1600
+2025-12-31,Sharjah,P001,67,Laptop,Laptop 1,3250,2225,15,0,0,149075
+2025-12-31,Sharjah,P002,62,Laptop,Laptop 2,3300,2250,18,0,0,139500
+2025-12-31,Sharjah,P003,65,Laptop,Laptop 3,3350,2275,21,0,0,147875
+2025-12-31,Sharjah,P004,44,Laptop,Laptop 4,3400,2300,24,0,0,101200
+2025-12-31,Sharjah,P005,19,Smartphone,Smartphone 1,1850,1275,15,0,0,24225
+2025-12-31,Sharjah,P006,60,Smartphone,Smartphone 2,1900,1300,18,0,0,78000
+2025-12-31,Sharjah,P007,45,Smartphone,Smartphone 3,1950,1325,21,0,0,59625
+2025-12-31,Sharjah,P008,56,Smartphone,Smartphone 4,2000,1350,24,0,0,75600
+2025-12-31,Sharjah,P009,46,Monitor,Monitor 1,900,555,15,0,0,25530
+2025-12-31,Sharjah,P010,30,Monitor,Monitor 2,950,580,18,0,0,17400
+2025-12-31,Sharjah,P011,46,Monitor,Monitor 3,1000,605,21,0,0,27830
+2025-12-31,Sharjah,P012,18,Monitor,Monitor 4,1050,630,24,1,0,11340
+2025-12-31,Sharjah,P013,12,Headphones,Headphones 1,290,135,15,1,0,1620
+2025-12-31,Sharjah,P014,89,Headphones,Headphones 2,340,160,18,0,0,14240
+2025-12-31,Sharjah,P015,21,Headphones,Headphones 3,390,185,21,1,0,3885
+2025-12-31,Sharjah,P016,5,Headphones,Headphones 4,440,210,24,1,0,1050
+2025-12-31,Sharjah,P017,45,Keyboard,Keyboard 1,170,90,15,0,0,4050
+2025-12-31,Sharjah,P018,61,Keyboard,Keyboard 2,220,115,18,0,0,7015
+2025-12-31,Sharjah,P019,65,Keyboard,Keyboard 3,270,140,21,0,0,9100
+2025-12-31,Sharjah,P020,26,Keyboard,Keyboard 4,320,165,24,0,0,4290
+2025-12-31,Sharjah,P021,56,Tablet,Tablet 1,1150,725,15,0,0,40600
+2025-12-31,Sharjah,P022,3,Tablet,Tablet 2,1200,750,18,1,0,2250
+2025-12-31,Sharjah,P023,21,Tablet,Tablet 3,1250,775,21,1,0,16275
+2025-12-31,Sharjah,P024,22,Tablet,Tablet 4,1300,800,24,1,0,17600
